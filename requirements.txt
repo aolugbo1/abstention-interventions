@@ -8,3 +8,5 @@ scikit-learn
 numpy
 pandas
 matplotlib
+pyyaml
+sentence-transformers

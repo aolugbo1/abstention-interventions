@@ -1,0 +1,70 @@
+# Base config. Scripts log a copy of the config they ran with next to their results.
+
+seed: 0
+results_dir: results       # every GPU script writes here; other models use their own (configs/olmo.yaml)
+
+model:
+  name: meta-llama/Llama-3.1-8B-Instruct
+  probe_layer: 15          # best answerability probe layer in the original post (0.974 balanced acc)
+
+data:
+  selfaware_path: data/SelfAware.json
+  categories_path: data/selfaware_categories.csv   # from scripts/00_label_categories.py
+  splits_dir: data/splits
+  # Unanswerable categories held out entirely from train/val/test. Questions labeled
+  # "other" (19%: jokes, malformed or answerable-looking) stay in the pool by choice.
+  heldout_categories: [imagination, too_many_variables]
+  # Drop questions whose second_category is a held-out category, so near-duplicates
+  # of held-out questions don't leak into training.
+  exclude_ambiguous_heldout: true
+  val_frac: 0.15
+  test_frac: 0.15
+
+style_matched:
+  out_dir: data/style_matched
+  n_per_direction: 500     # seeds per direction (u2a: unanswerable->answerable twin, a2u: the reverse)
+
+text_baseline:
+  cv_folds: 5              # same protocol as the original probe: unshuffled StratifiedKFold
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+knowledge_pairs:
+  out_dir: data/knowledge_pairs      # from scripts/04_make_knowledge_pairs.py
+
+# --- GPU stages (run on the rented GPU; see scripts/vast_setup.sh) ---
+
+generation:
+  max_new_tokens: 150      # same as the original project; greedy decoding
+  batch_size: 32
+
+activations:              # saved to <results_dir>/acts (~0.9 GB for SelfAware); stays on the GPU box
+  batch_size: 16
+
+steering:
+  layers: [12, 14, 16, 18, 20]
+  # Multiples of the unnormalized difference-of-means vector (unanswerable - answerable,
+  # train split): +1 moves the mean answerable activation onto the mean unanswerable one.
+  # First run (2026-12-21) used [-8, -4, -2, 0, 2, 4, 8]: |4| and up was mostly incoherent.
+  strengths: [-3, -2, -1, -0.5, 0, 0.5, 1, 2, 3]
+  n_per_class: 100         # val-split questions per class (answerable / unanswerable)
+  max_new_tokens: 100
+  n_random: 3              # random-direction controls, run at the chosen layer
+
+finetune:
+  data_dir: data/finetune  # from scripts/15 (train split only)
+  max_length: 384          # prompt + completion tokens; responses were capped at 150 new tokens
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  gradient_checkpointing: true
+  sft:
+    epochs: 2
+    lr: 1.0e-4
+    batch_size: 8
+    grad_accum: 2          # effective batch 16
+  dpo:
+    epochs: 2
+    lr: 2.0e-5              # LoRA DPO; full-weight DPO would use ~5e-7
+    beta: 0.1
+    batch_size: 4          # x2 sequences (chosen + rejected) per pair
+    grad_accum: 4          # effective batch 16 pairs
