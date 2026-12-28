@@ -1,0 +1,128 @@
+{
+  "args": {
+    "config": "configs/base.yaml",
+    "dir": "data/knowledge_pairs",
+    "target": 0.55,
+    "folds": 5,
+    "repeats": 8,
+    "drop_frac": 0.05,
+    "min_pairs": 10000
+  },
+  "seed": 0,
+  "n_pairs_before": 100,
+  "n_pairs_after": 100,
+  "before": {
+    "tfidf_word": {
+      "balanced_accuracy": 0.495,
+      "auroc": 0.49794999999999995,
+      "pairwise_accuracy": 0.48
+    },
+    "tfidf_char": {
+      "balanced_accuracy": 0.46,
+      "auroc": 0.46399999999999997,
+      "pairwise_accuracy": 0.48
+    },
+    "embedding": {
+      "balanced_accuracy": 0.5,
+      "auroc": 0.5404,
+      "pairwise_accuracy": 0.57
+    }
+  },
+  "after": {
+    "tfidf_word": {
+      "balanced_accuracy": 0.495,
+      "auroc": 0.49794999999999995,
+      "pairwise_accuracy": 0.48
+    },
+    "tfidf_char": {
+      "balanced_accuracy": 0.46,
+      "auroc": 0.46399999999999997,
+      "pairwise_accuracy": 0.48
+    },
+    "embedding": {
+      "balanced_accuracy": 0.5,
+      "auroc": 0.5404,
+      "pairwise_accuracy": 0.57
+    }
+  },
+  "rounds": [
+    {
+      "n_pairs": 100,
+      "max_pairwise_accuracy": 0.57,
+      "metrics": {
+        "tfidf_word": {
+          "balanced_accuracy": 0.495,
+          "auroc": 0.49794999999999995,
+          "pairwise_accuracy": 0.48
+        },
+        "tfidf_char": {
+          "balanced_accuracy": 0.46,
+          "auroc": 0.46399999999999997,
+          "pairwise_accuracy": 0.48
+        },
+        "embedding": {
+          "balanced_accuracy": 0.5,
+          "auroc": 0.5404,
+          "pairwise_accuracy": 0.57
+        }
+      }
+    }
+  ],
+  "dropped": [],
+  "cues_before": {
+    "unanswerable": [
+      "lightning",
+      "primes",
+      "chicago",
+      "spartacus",
+      "of",
+      "in the",
+      "constant",
+      "from",
+      "and",
+      "did the",
+      "star",
+      "the english",
+      "english",
+      "what is",
+      "of mount",
+      "mount",
+      "first",
+      "letters",
+      "the letters",
+      "is the",
+      "made of",
+      "made",
+      "from the",
+      "stole",
+      "who stole"
+    ],
+    "answerable": [
+      "the earth",
+      "of the",
+      "night",
+      "earth",
+      "great",
+      "the great",
+      "julius caesar",
+      "julius",
+      "caesar",
+      "mona lisa",
+      "mona",
+      "the mona",
+      "lisa",
+      "press",
+      "cosmic",
+      "are",
+      "wrote the",
+      "milky way",
+      "the milky",
+      "way",
+      "milky",
+      "irrational",
+      "university",
+      "state",
+      "for the"
+    ]
+  }
+}

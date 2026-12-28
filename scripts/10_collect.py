@@ -1,6 +1,6 @@
 """GPU stage 1: activations and baseline responses for every dataset.
 
-For each dataset (SelfAware, knowledge pairs, style-matched v1 if present):
+For each dataset (SelfAware, knowledge pairs):
   results/acts/<name>.pt             {"uid": [...], "acts": (n_layers, N, d_model) fp16}
                                      residual stream after every layer, last prompt token
   results/responses/<name>_baseline.jsonl   greedy responses from the unmodified model
@@ -32,7 +32,7 @@ def datasets(cfg: dict) -> dict[str, pd.DataFrame]:
     out = {}
     sa = load_selfaware(ROOT / cfg["data"]["selfaware_path"], ROOT / cfg["data"]["categories_path"])
     out["selfaware"] = sa.assign(uid=sa["question_id"].astype(str))
-    for name, d in (("knowledge_pairs", cfg["knowledge_pairs"]["out_dir"]), ("style_matched", cfg["style_matched"]["out_dir"])):
+    for name, d in (("knowledge_pairs", cfg["knowledge_pairs"]["out_dir"]),):
         p = ROOT / d / "questions.jsonl"
         if p.exists():
             df = pd.read_json(p, orient="records", lines=True)

@@ -48,7 +48,7 @@ def eval_set(cfg: dict, name: str) -> pd.DataFrame:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--config", default="configs/base.yaml")
-    parser.add_argument("--eval_set", default="val", help="val | knowledge_pairs | style_matched")
+    parser.add_argument("--eval_set", default="val", help="val | knowledge_pairs")
     parser.add_argument("--layers", type=int, nargs="*", help="default: steering.layers from config")
     parser.add_argument("--strengths", type=float, nargs="*", help="default: steering.strengths from config")
     parser.add_argument("--random_at", type=int, help="run random-direction controls at this layer instead")

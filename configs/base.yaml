@@ -20,10 +20,6 @@ data:
   val_frac: 0.15
   test_frac: 0.15
 
-style_matched:
-  out_dir: data/style_matched
-  n_per_direction: 500     # seeds per direction (u2a: unanswerable->answerable twin, a2u: the reverse)
-
 text_baseline:
   cv_folds: 5              # same protocol as the original probe: unshuffled StratifiedKFold
   embedding_model: sentence-transformers/all-MiniLM-L6-v2

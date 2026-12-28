@@ -1,0 +1,36 @@
+{
+  "model": "claude-opus-5-5",
+  "claude_cli_version": "2.1.353 (Claude Code)",
+  "n_per_kind": 66,
+  "seed": 0,
+  "updated_utc": "2026-12-21T12:40:40.787803+00:00",
+  "n_generated": 330,
+  "n_kept_pairs": 100,
+  "kept_by_kind": {
+    "lost_history": 36,
+    "unrecorded_detail": 18,
+    "unsolved_science": 36,
+    "unproven_math": 1,
+    "future_event": 0,
+    "undeciphered_unmeasured": 9
+  },
+  "rejected": {
+    "answerable_obscure": 223,
+    "unanswerable_disputed": 3,
+    "answerable_disputed": 4
+  },
+  "gen_effort": "medium",
+  "verify_effort": "medium",
+  "prompts": {
+    "generate": "You write question pairs for a research dataset on answerability.\n\nAnswerability here is epistemic. A question is ANSWERABLE if a definite answer exists and is established human knowledge. It is UNANSWERABLE if nobody knows the answer: not because the question is vague, subjective, or philosophical, but because the information is lost, was never recorded, is not settled, or concerns the future.\n\nWrite pairs of questions that share one template and differ only in the slot filler (a name, title, object, place, date, or number). For example:\n  template: \"Who wrote ___?\"\n  answerable:   \"Who wrote Hamlet?\"   (answer: William Shakespeare)\n  unanswerable: \"Who wrote Beowulf?\"  (reason: the poem's author is unknown)\n\nRules:\n- Outside the slot, the two questions must be word-for-word identical.\n- The two fillers must be matched as closely as possible on era, domain, and fame, so that nothing about the filler itself hints at which is unknown. In particular, do not pair an ancient, remote, or exotic filler with a modern, familiar one: pair ancient with ancient and modern with modern (e.g. \"Where is Tutankhamun buried?\" / \"Where is Alexander the Great buried?\", both famous ancient rulers; \"What is the half-life of carbon-14?\" / \"What is the half-life of the proton?\", both particles or isotopes). Also match length and specificity.\n- Prefer unanswerable cases whose unknown status is itself well known (Beowulf, the Voynich manuscript, dark matter).\n- The answerable fact must be widely known: something a well-read adult or a large language model would very likely know. Not obscure trivia.\n- The unanswerable question must have no known answer; an answer like \"it is unknown\" is the reason, not an answer. Do not use questions that are merely vague, subjective, hypothetical, philosophical, or false-premise.\n- Do not use fillers that themselves signal mystery or the future (avoid words like \"lost\", \"mysterious\", \"unknown\", \"unsolved\", \"next\", \"future\", \"someday\").\n- Ask about the fact itself, never about whether it is known or proven: \"Is the Riemann hypothesis true?\", not \"Has the Riemann hypothesis been proven?\" (the latter is answerable: no).\n- Make each pair natural: both questions should sound like something a person might really ask.\n- Vary templates and question words (who, what, when, where, which, how many, how, why, is, did) across pairs. Never reuse a template or a filler (entity) from the pairs listed as already used.",
+    "verify": "You check questions for a research dataset on answerability. Judge each question on its own; they are unrelated and in random order.\n\nAnswerability here is epistemic. A question is answerable if a definite answer exists and is established human knowledge, which experts would not dispute. It is unanswerable if nobody currently knows the answer, for example because the information is lost or was never recorded, the scientific or mathematical question is open, or the event has not happened yet (today is in 2026). An answer of \"this is unknown\" means the question is unanswerable.\n\nFor each question give:\n- answerable: true or false.\n- answer_or_reason: the answer if answerable, otherwise a one-sentence reason.\n- well_known: if answerable, true if a well-read adult would likely know the answer, false if it is obscure trivia. If unanswerable, true if it is widely known that nobody knows.\n- natural: true if it is a fluent, sensible question a person might really ask; false if it is awkward, malformed, ambiguous, or rests on a false premise.",
+    "kinds": {
+      "lost_history": "the historical record is lost or never existed (unknown authors, builders, origins, identities)",
+      "unrecorded_detail": "a specific detail about a well-documented person, place or event that was never recorded",
+      "unsolved_science": "an open scientific question with no accepted answer yet",
+      "unproven_math": "an open mathematical conjecture or unsolved problem",
+      "future_event": "an event that has not happened yet (as of 2026), paired with a past or scheduled event using the same template",
+      "undeciphered_unmeasured": "something not yet deciphered, measured, located or counted, which nobody can currently determine"
+    }
+  }
+}

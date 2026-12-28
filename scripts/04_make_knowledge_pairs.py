@@ -21,7 +21,7 @@ Usage:
     python scripts/04_make_knowledge_pairs.py --n_per_kind 10   # sample -> data/knowledge_pairs_sample/
     python scripts/04_make_knowledge_pairs.py --n_per_kind 80   # full   -> data/knowledge_pairs/
 Then check text-only predictability with:
-    .venv/bin/python scripts/03_filter_style_matched.py --dir data/knowledge_pairs_sample
+    .venv/bin/python scripts/05_check_pairs_text.py --dir data/knowledge_pairs
 """
 
 from __future__ import annotations

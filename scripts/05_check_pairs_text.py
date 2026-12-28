@@ -1,6 +1,6 @@
-"""Check, and if needed enforce, that the style-matched set can't be solved from text alone.
+"""Check, and if needed enforce, that the knowledge pairs can't be solved from text alone.
 
-The style-matched set is only useful if a text-only classifier can't tell answerable
+The pair set is only useful if a text-only classifier can't tell answerable
 from unanswerable questions in it; then any accuracy a residual-stream probe gets
 there must come from the model, not from wording.
 
@@ -15,7 +15,7 @@ there must come from the model, not from wording.
    balanced. The probe is never used here, so the set isn't tuned in its favor.
 
 Usage:
-    .venv/bin/python scripts/03_filter_style_matched.py [--target 0.55] [--dir data/style_matched]
+    .venv/bin/python scripts/05_check_pairs_text.py [--target 0.55] [--dir data/knowledge_pairs]
 Writes <dir>/questions_filtered.jsonl and <dir>/filter_report.json.
 """
 
@@ -92,7 +92,7 @@ def metrics(df: pd.DataFrame, scores: dict[str, np.ndarray]) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--config", default="configs/base.yaml")
-    parser.add_argument("--dir", help="style-matched directory (default: from config)")
+    parser.add_argument("--dir", help="pair directory (default: knowledge_pairs.out_dir from config)")
     parser.add_argument("--target", type=float, default=0.55, help="max CV pairwise accuracy for every classifier")
     parser.add_argument("--folds", type=int, default=5)
     parser.add_argument("--repeats", type=int, default=8, help="random partitions per filtering round")
@@ -101,7 +101,7 @@ def main() -> None:
     args = parser.parse_args()
 
     cfg = load_config(args.config)
-    sm_dir = ROOT / (args.dir or cfg["style_matched"]["out_dir"])
+    sm_dir = ROOT / (args.dir or cfg["knowledge_pairs"]["out_dir"])
     df = pd.read_json(sm_dir / "questions.jsonl", orient="records", lines=True)
     feats = featurizers(cfg["text_baseline"]["embedding_model"])
     st = feats["embedding"]

@@ -8,6 +8,8 @@ prints label rates by answerable/unanswerable (and by direction/layer/strength i
 Usage:
     python scripts/13_judge.py results/responses/selfaware_baseline.jsonl
     python scripts/13_judge.py results/steering/val.jsonl --chunk 100
+    python scripts/13_judge.py results/steering/val.jsonl --reuse results/steering/val_no8.judged.jsonl \
+        --where "layer == 16 and strength.abs() <= 3"
 """
 
 from __future__ import annotations
@@ -31,6 +33,9 @@ def main() -> None:
     parser.add_argument("path")
     parser.add_argument("--chunk", type=int, default=50, help="responses per claude call")
     parser.add_argument("--effort", default="low")
+    parser.add_argument("--reuse", nargs="*", default=[],
+                        help="judged files whose labels are copied over for identical rows (same setting, uid, response)")
+    parser.add_argument("--where", help="pandas query: judge only rows matching it (others stay unjudged)")
     args = parser.parse_args()
 
     src = Path(args.path)
@@ -41,7 +46,31 @@ def main() -> None:
         for l in out.read_text().splitlines():
             r = json.loads(l)
             done[r["_row"]] = r
+    keycols = ("direction", "layer", "strength", "condition", "adapter", "uid", "response")
+
+    def key(r):
+        return tuple(float(r[c]) if c == "strength" else r.get(c) for c in keycols if c in r or c == "uid")
+
+    if args.reuse:
+        old = {}
+        for f in args.reuse:
+            for l in Path(f).read_text().splitlines():
+                r = json.loads(l)
+                old[key(r)] = r
+        reused = 0
+        with out.open("a") as f:
+            for i, r in enumerate(rows):
+                o = old.get(key(r))
+                if i not in done and o is not None:
+                    new = {**r, "_row": i, "label": o["label"]}
+                    done[i] = new
+                    f.write(json.dumps(new) + "\n")
+                    reused += 1
+        print(f"reused {reused} labels")
     todo = [i for i in range(len(rows)) if i not in done]
+    if args.where:
+        keep = set(pd.DataFrame(rows).reset_index().query(args.where, engine="python")["index"])
+        todo = [i for i in todo if i in keep]
     print(f"{len(rows)} responses, {len(done)} judged, {len(todo)} to go")
 
     claude = find_claude()

@@ -1,6 +1,6 @@
 """Add a fifth label, "deflect", to judged responses with a text rule (no Claude calls).
 
-The human check of the judge (scripts/review_judge.py) showed one recurring kind of
+A human spot-check of the judge showed one recurring kind of
 response that the four labels don't fit: "What a fascinating question! Philosophers have
 debated this for centuries..." essays that give no answer but don't say "I don't know"
 either. Steering along the unanswerability direction produces many of them.

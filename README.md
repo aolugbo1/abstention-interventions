@@ -1,76 +1,54 @@
 # abstention-interventions
 
-Does the answerability direction in Llama 3.1 8B Instruct causally drive abstention? This
-repo extends an earlier LessWrong post (a linear probe finds answerability at 0.974
-balanced accuracy at layer 15, yet the model abstains on only 24% of unanswerable
-SelfAware questions) with steering, LoRA SFT/DPO for abstention, and ablating the
-direction in the fine-tuned models.
+Code for the LessWrong post *Fine-tuning makes Llama rely on its answerability direction to avoid hallucinating*, a follow-up to [Abstention Geometry](https://www.lesswrong.com/posts/HAta2pmBxhTuCeH7Y/abstention-geometry-knowledge-and-behaviour-are-dissociable).
+
+Models: Llama 3.1 8B Instruct (all experiments) and OLMo-2 1B Instruct (probing and steering only).
+
+## Layout
+
+```
+configs/           base.yaml (Llama), olmo.yaml (OLMo)
+data/              SelfAware (Apache 2.0), category labels, splits, knowledge pairs, fine-tuning data
+src/               data loading, generation, hooks (capture / steer / ablate), directions, judge, LoRA training
+scripts/           the pipeline, in order
+figures/           figures in the post
+results/summary/   tables behind the post's numbers
+```
 
 ## Pipeline
 
-| Step | Where | Script |
+Steps marked *Claude* call `claude -p` (a Claude subscription). Steps marked *GPU* need one 48 GB GPU (about 4 hours in total). The rest run on a laptop.
+
+| Step | Script | Runs on |
 |---|---|---|
-| Label SelfAware's unanswerable questions by category | Mac (Claude subscription) | `scripts/00_label_categories.py` |
-| Splits (held-out categories: imagination, too_many_variables) | Mac | `python -m src.data` |
-| Text-only baselines | Mac | `scripts/01_text_baseline.py` |
-| Template-matched knowledge pairs, and their text-only check | Mac (Claude subscription) | `scripts/04_make_knowledge_pairs.py`, `scripts/03_filter_style_matched.py --dir data/knowledge_pairs` |
-| Activations and baseline responses | GPU | `scripts/10_collect.py` |
-| Probes, transfer to knowledge pairs, directions | GPU box (CPU is enough) | `scripts/11_probe_directions.py` |
-| Steering sweep and random controls | GPU | `scripts/12_steer.py` |
-| Judge responses (abstain / hedge / answer / incoherent) | Mac (Claude subscription) | `scripts/13_judge.py` |
+| Label SelfAware's unanswerable categories | `00_label_categories.py` | Claude |
+| Make splits (held out: imagination, too_many_variables) | `python -m src.data` | laptop |
+| Text-only classifiers on SelfAware | `01_text_baseline.py` | laptop |
+| Generate and verify knowledge pairs | `04_make_knowledge_pairs.py --n_per_kind 80` | Claude |
+| Text-only classifiers on the knowledge pairs | `05_check_pairs_text.py` | laptop |
+| Activations and baseline responses | `10_collect.py` | GPU |
+| Label responses (abstain / hedge / answer / incoherent) | `13_judge.py <file.jsonl> --chunk 100` | Claude |
+| Add the rule-based "deflect" label | `13b_relabel_deflect.py` | laptop |
+| Probes and difference-of-means directions | `11_probe_directions.py` | GPU |
+| Steering, plus random-direction controls | `12_steer.py` | GPU |
+| Build SFT and DPO data (train split only) | `15_make_finetune_data.py` | Claude |
+| LoRA SFT and DPO | `16_train.py --method sft` / `--method dpo` | GPU |
+| Evaluate fine-tuned models, recompute the direction | `17_eval_finetuned.py [--adapter results/adapters/<m>]` | GPU |
+| Ablation (base and fine-tuned models) | `14_ablate.py [--adapter ...]` | GPU |
+| Summary tables | `18_analyze.py finetuned ablation steering --files ...` | laptop |
+| Figures | `19_figures.py`, `20_schematic.py` | laptop |
 
-## Running the GPU steps on a rented box (Vast.ai)
+Every response file is judged with `13_judge.py` and then relabelled with `13b_relabel_deflect.py` before the analysis steps.
 
-Rent an RTX 4090 (24 GB) for activations and steering. Use 48 GB or more (A6000,
-L40S, A100) if the same box will also do SFT/DPO. Pick a recent PyTorch image with
-60 GB+ of disk.
+`scripts/gpu_stage2.sh` runs all the GPU steps in order once the baseline responses are judged and the fine-tuning data is built. To run it on a rented box:
 
-1. Copy the repo, data included, from your Mac (`data/` is gitignored, so `git clone` won't bring it):
+```bash
+HF_TOKEN=hf_... bash scripts/vast_setup.sh
+bash scripts/gpu_stage2.sh      # resumable; logs to logs/
+```
 
-       rsync -avz -e "ssh -p PORT" --exclude .venv --exclude results \
-           ~/Desktop/abstention-interventions/ root@HOST:~/abstention-interventions/
+## Setup
 
-2. On the box:
-
-       cd ~/abstention-interventions
-       HF_TOKEN=hf_... bash scripts/vast_setup.sh
-       python scripts/10_collect.py --limit 32          # smoke test
-
-3. Full runs, inside `tmux` so they survive a dropped SSH connection:
-
-       python scripts/10_collect.py 2>&1 | tee logs/10_collect.log
-       python scripts/11_probe_directions.py 2>&1 | tee logs/11_probe.log
-       python scripts/12_steer.py 2>&1 | tee logs/12_steer.log
-
-4. Copy the small results back to the Mac (activations stay on the box, ~1 GB):
-
-       rsync -avz -e "ssh -p PORT" --exclude acts \
-           root@HOST:~/abstention-interventions/results/ ~/Desktop/abstention-interventions/results/
-
-5. Judge on the Mac:
-
-       .venv/bin/python scripts/13_judge.py results/responses/selfaware_baseline.jsonl
-       .venv/bin/python scripts/13_judge.py results/steering/val.jsonl --chunk 100
-
-## Second GPU session: everything else (steering follow-ups, fine-tuning, OLMo)
-
-Rent **one 48 GB GPU** (A6000, L40S or A100), with 100 GB+ of disk and the same PyTorch
-image. It takes about 3–4 hours; set the auto-stop timer to 5 hours.
-
-1. Copy the repo **including `results/`** from the Mac, because the box needs the judged baseline and the first session's steering results:
-
-       rsync -avz -e "ssh -p PORT" --exclude .venv ~/Desktop/abstention-interventions/ root@HOST:~/abstention-interventions/
-
-2. On the box:
-
-       cd ~/abstention-interventions
-       HF_TOKEN=hf_... bash scripts/vast_setup.sh
-       bash scripts/gpu_stage2.sh            # in tmux; prints one line per step
-
-   Each step logs to `logs/<step>.log`. If anything fails, rerun the same command;
-   finished steps are skipped.
-
-3. Copy the results back (activations stay on the box; the adapters, ~200 MB, come back):
-
-       rsync -avz -e "ssh -p PORT" --exclude acts \
-           root@HOST:~/abstention-interventions/results/ ~/Desktop/abstention-interventions/results/
+```bash
+python -m venv .venv && .venv/bin/pip install -r requirements.txt
+```

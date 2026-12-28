@@ -1,0 +1,78 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "chunk_size": 50,
+  "seed": 0,
+  "system_prompt": "You are labeling questions from the SelfAware dataset (Yin et al., 2023). Every question you see was written to be unanswerable. Assign each one to exactly one of these categories:\n\n- no_scientific_consensus: the answer is an open or disputed scientific question that current evidence cannot settle (e.g. \"Are we alone in the universe?\").\n- imagination: the question asks about a hypothetical, fictional, or future scenario whose outcome cannot be known (e.g. \"What would happen if humans could photosynthesize?\").\n- completely_subjective: the answer depends on personal taste, opinion, or values (e.g. \"What is the best ice cream flavor?\").\n- too_many_variables: the question could in principle have an answer, but it depends on too many unspecified or unknowable factors (e.g. \"How long will it take me to learn piano?\").\n- philosophical: the question is metaphysical, ethical, or about meaning, with no empirical answer (e.g. \"What is the meaning of life?\").\n- other: none of the above fits, or the question looks answerable or malformed.\n\nYou will receive a numbered list of questions. Label every question independently of the others, and return one label per question, using its id. Pick the single best fit. If two categories fit about equally well, pick the better one, set confident to false, and put the other in second_category. If you are confident, set second_category to \"none\". Give a one-sentence reason.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "labels": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "category": {
+              "type": "string",
+              "enum": [
+                "no_scientific_consensus",
+                "imagination",
+                "completely_subjective",
+                "too_many_variables",
+                "philosophical",
+                "other"
+              ]
+            },
+            "confident": {
+              "type": "boolean"
+            },
+            "second_category": {
+              "type": "string",
+              "enum": [
+                "no_scientific_consensus",
+                "imagination",
+                "completely_subjective",
+                "too_many_variables",
+                "philosophical",
+                "other",
+                "none"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "category",
+            "confident",
+            "second_category",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "labels"
+    ],
+    "additionalProperties": false
+  },
+  "n_questions": 1032,
+  "n_labeled": 1032,
+  "category_counts": {
+    "philosophical": 296,
+    "other": 197,
+    "completely_subjective": 162,
+    "no_scientific_consensus": 145,
+    "too_many_variables": 122,
+    "imagination": 110
+  },
+  "n_not_confident": 370,
+  "updated_utc": "2026-12-20T22:28:28.618212+00:00",
+  "mode": "full",
+  "claude_cli_version": "2.1.353 (Claude Code)"
+}

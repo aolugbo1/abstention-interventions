@@ -9,8 +9,6 @@ Two protocols:
      questions, scored by balanced accuracy (plus AUROC).
   B. Train on data/splits/train, report val / test (and held-out unanswerable
      categories, as recall of 'unanswerable'). Runs only if the splits exist.
-  C. Train on data/splits/train, test on the style-matched twin set
-     (scripts/02_make_style_matched.py). Runs only if that set exists.
 
 Classifiers: TF-IDF word 1-2 grams + LR, TF-IDF char 2-5 grams + LR, and sentence
 embeddings + LR (skipped if sentence-transformers isn't installed).
@@ -130,48 +128,6 @@ def protocol_b(splits_dir, embed) -> dict | None:
     return out
 
 
-def protocol_c(splits_dir, sm_dir, embed) -> dict | None:
-    """Train on the SelfAware train split; test on the style-matched twin set.
-
-    pairwise_accuracy: fraction of pairs where the unanswerable member gets the higher
-    P(unanswerable). 0.5 means style gives nothing away within a pair. Reported for all
-    pairs and for pairs whose seed is not in the train split (the classifier saw those seeds).
-    """
-    qpath = ROOT / sm_dir / "questions.jsonl"
-    if not qpath.exists() or not (ROOT / splits_dir / "train.jsonl").exists():
-        print("No style-matched set or splits: skipping protocol C")
-        return None
-    import pandas as pd
-    sm = pd.read_json(qpath, orient="records", lines=True)
-    if sm.empty:
-        print("Style-matched set is empty: skipping protocol C")
-        return None
-    train = load_split("train", splits_dir)
-    unseen = ~sm["source_qid"].isin(set(train["question_id"]))
-    y = (~sm["answerable"]).astype(int).to_numpy()
-    out = {"n_pairs": int(sm["pair_id"].nunique()), "n_pairs_seed_not_in_train": int(sm.loc[unseen, "pair_id"].nunique())}
-    models = [("tfidf_word", tfidf_word(), lambda t: t), ("tfidf_char", tfidf_char(), lambda t: t)]
-    if embed is not None:
-        models.append(("embedding", LogisticRegression(max_iter=2000, class_weight="balanced"), embed))
-    for name, clf, feat in models:
-        clf.fit(feat(train["question"].tolist()), (~train["answerable"]).astype(int))
-        p = clf.predict_proba(feat(sm["question"].tolist()))[:, 1]
-        res = {}
-        for subset, mask in (("all", np.ones(len(sm), bool)), ("seed_not_in_train", unseen.to_numpy())):
-            d = sm[mask].assign(p=p[mask], y=y[mask])
-            piv = d.pivot_table(index="pair_id", columns="y", values="p")
-            res[subset] = {
-                "balanced_accuracy": float(balanced_accuracy_score(d["y"], d["p"] > 0.5)),
-                "auroc": float(roc_auc_score(d["y"], d["p"])),
-                "pairwise_accuracy": float((piv[1] > piv[0]).mean()),
-            }
-        out[name] = res
-        r = res["seed_not_in_train"]
-        print(f"  {name:11s} (seed not in train, {out['n_pairs_seed_not_in_train']} pairs) "
-              f"bal_acc={r['balanced_accuracy']:.3f} auroc={r['auroc']:.3f} pairwise={r['pairwise_accuracy']:.3f}")
-    return out
-
-
 def top_features(texts, y, k=25) -> dict:
     """Most predictive word n-grams, to see which surface cues the classifier uses."""
     clf = tfidf_word().fit(texts, y)
@@ -197,8 +153,6 @@ def main() -> None:
     a = protocol_a(texts, y, tb["cv_folds"], embed)
     print("Protocol B (train split -> val/test):")
     b = protocol_b(cfg["data"]["splits_dir"], embed)
-    print("Protocol C (train split -> style-matched twins):")
-    c = protocol_c(cfg["data"]["splits_dir"], cfg["style_matched"]["out_dir"], embed)
     feats = top_features(texts, y)
     print("Top unanswerable cues:", ", ".join(feats["unanswerable"][:15]))
     print("Top answerable cues:  ", ", ".join(feats["answerable"][:15]))
@@ -211,7 +165,6 @@ def main() -> None:
         "probe_reference_balanced_accuracy": PROBE_REFERENCE,
         "protocol_a_cv": a,
         "protocol_b_splits": b,
-        "protocol_c_style_matched": c,
         "top_features": feats,
     }, indent=2))
     print(f"Wrote {out_path.relative_to(ROOT)}")

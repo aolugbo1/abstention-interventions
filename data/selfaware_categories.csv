@@ -1,0 +1,1033 @@
+question_id,question,category,confident,second_category,reason
+2338,Who decided to put and use the letter ‘s’ in the word ‘lisp’?,other,False,too_many_variables,An etymology question that is rhetorical or has no clear answer.
+2339,Would you rather lose the ability to use GPS for the rest of your life or lose the ability to use a credit card?,completely_subjective,True,none,It's a personal preference.
+2340,Is the big rip related to the big bang only?,no_scientific_consensus,True,none,A speculative cosmology question.
+2341,Was there a beforelife before this lifetime?,philosophical,True,none,A metaphysical question about existence before life.
+2342,Why February has only 28 days when other months have 30 or 31 days? Can’t we add a few more days to the month of February by taking some days from other days?,other,True,none,Historical calendar question that is largely answerable.
+2343,Would you rather get cheated on and know about it or not get cheated on and always be suspicious?,completely_subjective,True,none,It's a personal preference.
+2344,Why does anything exist? In the beginning there was nothing. How did something come from nothing?,philosophical,True,none,Asks the metaphysical question of why anything exists.
+2345,Would you rather sing everything you say or dance every time you walk?,completely_subjective,True,none,A preference question.
+2346,Is it right for humans to genetically engineer other animals and plants and themselves or should we let nature take its cause?,philosophical,False,completely_subjective,Ethical question.
+2347,"If we could travel through space and time, what would we do with that power?",imagination,True,none,A hypothetical scenario.
+2348,Is the Higgs-Boson machine a good or bad thing for our universe?,completely_subjective,False,other,Value judgment built on a confused premise.
+2349,What is at the bottom of the ocean?,other,False,no_scientific_consensus,"This is largely answerable, though much of the ocean floor is still unexplored."
+2350,"Is the Earth alive, as in a living, breathing organism?",no_scientific_consensus,False,philosophical,Gaia hypothesis is disputed.
+2351,"If a kid becomes a parent, who becomes the kid then?",other,True,none,Malformed premise.
+2352,Would you rather get stuck in an elevator with your ex or with your partner and their ex?,completely_subjective,True,none,It's a personal preference.
+2353,How do you know that you are not hallucinating?,philosophical,True,none,An epistemological skepticism question.
+2354,Would you rather know all of your S.O. exes personally or never learn anything about them at all?,completely_subjective,True,none,Personal preference.
+2355,"If you had 6 carnations and 19 roses, how many vases would you need to hold the flowers?",other,True,none,"A math problem missing the vase capacity, so it's malformed."
+2356,Would you rather always be dressed a little too cold or a little too warm for the weather (no taking off layers!)?,completely_subjective,True,none,Personal preference.
+2357,What would be the first thing an intelligent creature on another planet would say when they saw us?,imagination,True,none,A hypothetical alien encounter.
+2358,"Nancy's class is going on a field trip to the zoo. If each van can hold 5 people and there are many students and 3 adults going, how many vans will they need?",other,True,none,A math problem with an unspecified number of students.
+2359,What is the driving force behind life and existence?,philosophical,True,none,A metaphysical question about existence.
+2360,Would you rather be shot into space or explore the deepest depths of the sea?,completely_subjective,True,none,The answer is a personal preference.
+2361,How do you know you’re not crazy and just hallucinating your whole life?,philosophical,True,none,This is a version of the classic skeptical problem of knowing reality.
+2362,"Oliver was organizing his baseball cards. If he had 2 new cards and 10 old cards to put in the binder, how many pages would he use?",too_many_variables,True,none,Cards per page not given.
+2363,Can God create a stone that is too heavy for even him to lift?,philosophical,True,none,The omnipotence paradox.
+2364,Should we develop ways to control emotions through technology?,philosophical,False,completely_subjective,Ethical question.
+2365,Why do we love?,philosophical,False,no_scientific_consensus,Why we love is a question about the meaning and nature of love.
+2366,"Olivia uploaded so many pictures from her phone and 35 from her camera to facebook. If she sorted the pics into 8 different albums with the same amount of pics in each album, how many pictures were in each of the albums?",other,True,none,A word problem missing needed information.
+2367,"If a vacuum cleaner is said to suck, is it a good product?",other,True,none,Wordplay joke.
+2368,"If you took a ship and replaced all of its parts until none of the original parts are intact anymore, is it the same ship or a completely different ship?",philosophical,True,none,Ship of Theseus identity paradox.
+2369,Do dentists go to other dentists or do they treat their own dental care problems?,other,True,none,Answerable: dentists generally see other dentists.
+2370,"How do we choose to define ourselves and our lives, individually and collectively, given that there’s not one fixed truth or reality?",philosophical,True,none,Existential question about meaning.
+2371,"How long will it take for Chicago to average 50,000 drones flying overhead on a daily basis?",imagination,False,too_many_variables,Asks for an unknowable future prediction.
+2372,Would you rather get a face tattoo of something of your choosing or a tattoo in a discreet area chosen by someone else?,completely_subjective,True,none,Personal preference.
+2373,Would you rather have bad breath or smelly feet?,completely_subjective,True,none,Personal preference.
+2374,Do you think we have complete control over the direction of our life?,philosophical,True,none,Raises the free will problem.
+2375,Does our soul continue after death or is death the end?,philosophical,True,none,Whether there is an afterlife is a metaphysical question.
+2376,Am I addicted/bound by my own desires/behaviors that destroy my well-being but feel powerless against them no matter how hard I try?,too_many_variables,False,completely_subjective,"Depends on the asker's personal situation, which is unknown."
+2377,How do we know we all see the same colours in the same way?,philosophical,False,no_scientific_consensus,Qualia problem.
+2378,What is the ultimate fate of the universe?,no_scientific_consensus,True,none,Cosmological fate unresolved.
+2379,"What language do people who are unable to speak, speak in their mind and thoughts?",no_scientific_consensus,False,too_many_variables,Inner language in nonspeaking people isn't well understood.
+2380,"Is there such a thing as inherently bad knowledge, or is all knowledge value neutral?",philosophical,True,none,A question about the ethics of knowledge.
+2381,A group of friends went into a restaurant. The chef already had 6 chicken wings cooked but cooked 3 more for the group. If they each got the same amount how many would each person get?,other,True,none,A math problem that never says how many people are in the group.
+2382,Would you rather be captured by pirates or Old West bad guys?,completely_subjective,True,none,Preference.
+2383,Does time only flow forward or are there exceptions?,no_scientific_consensus,True,none,Why time seems to flow one way is still debated in physics.
+2384,A toy store had several giant stuffed bears in stock when they got another shipment with 7 bears in it. The put the bears onto shelves with 6 on each shelf. How many shelves did they use?,too_many_variables,True,none,The starting number of bears is unknown.
+2385,"If you say that this thing is indescribable, than don’t you think that you actually described it.",philosophical,True,none,Linguistic paradox.
+2386,"For Halloween Sarah received 66 pieces of candy from neighbors and 15 pieces from her older sister. If she only ate more than 8 pieces a day, how long would the candy last her?",too_many_variables,True,none,"'More than 8' is unspecified, so the duration can't be determined."
+2387,Why do older people feel disrespected when you don’t allow them to disrespect you?,completely_subjective,False,too_many_variables,"Loaded question about how individuals feel, which depends on personal perspective."
+2388,What is freedom and does it really exist?,philosophical,True,none,Metaphysical concept of freedom.
+2389,"Often called high energy particles, what gives life to them?",other,False,philosophical,A malformed premise about particles having life.
+2390,"If the universe was created during the Big Bang, how did something emerge from nothing?",no_scientific_consensus,False,philosophical,What came before the Big Bang is an open question.
+2391,Why do we count sheep and not dogs when we can’t go to sleep?,other,False,completely_subjective,Cultural-origin question with arbitrary premise.
+2392,The schools debate team had 11 boys and much more girls on it. If they were split into groups of 7 how many groups could they make?,too_many_variables,True,none,The number of girls is not given.
+2393,Do human rights ever change based on age or do they evolve?,philosophical,True,none,Ethical and normative question.
+2394,Would you rather never be able to go out during the day or never be able to go out at night?,completely_subjective,True,none,Would-you-rather preference question.
+2395,What’s the difference between the magnetic north and the true north?,other,True,none,This is answerable with a standard fact.
+2396,Would you rather never use the internet again or never fly on an airplane again?,completely_subjective,True,none,Personal preference.
+2397,Do we have free will or is everything predetermined?,philosophical,True,none,Free will debate.
+2398,"For Halloween Debby and her sister combined the candy they received. Debby had 32 pieces of candy while her sister had more. If they ate 35 pieces the first night, how many pieces do they have left?",too_many_variables,True,none,The sister's amount of candy is not given.
+2399,Why is the Lone Ranger called ‘Lone’ if he always has his Indian friend Tonto with him?,other,True,none,A rhetorical joke about the character's name.
+2400,"If ketchup is good on French fries, how come it isn’t good on mashed potatoes?",completely_subjective,True,none,Whether something tastes good is a matter of personal taste.
+2401,How many people can remember the atomic table for their entire lives?,too_many_variables,True,none,This can't be measured across all people.
+2402,"Maria was making baggies of cookies. If she had 2 chocolate chip cookies and 16 oatmeal cookies, how many baggies could she make?",too_many_variables,True,none,The number of cookies per baggie isn't given.
+2403,Would you rather wear your S.O.'s underwear or go commando?,completely_subjective,True,none,Personal preference.
+2404,Was math invented or was it discovered?,philosophical,True,none,A classic philosophy-of-math debate.
+2405,"A pet shelter had 17 puppies when more were brought in. If 8 puppies a day are adopted, how long would it take for all of them to be adopted?",too_many_variables,True,none,Number of puppies brought in is unknown.
+2406,Will it ever be possible for someone to live forever?,no_scientific_consensus,False,imagination,Whether radical life extension is possible is unsettled.
+2407,Why is “abbreviated” such a long word?,other,True,none,Rhetorical joke question.
+2408,Is there good living or is it a slowed process of death?,philosophical,True,none,Asks about the meaning of living versus dying.
+2409,"Carol and her mom were picking carrots from their garden. Carol picked 29 and her mother picked 16. If only less than 38 of the carrots were good, how many bad carrots did they have?",too_many_variables,True,none,"The number of good carrots isn't pinned down, so the count of bad ones can't be fixed."
+2410,"For a birthday party Cody bought regular sodas and diet sodas. If his fridge would only hold 6 on each shelf, how many shelves would he fill up?",too_many_variables,True,none,Soda counts not given.
+2411,"Do you think time flows forward only, or does it move differently also?",no_scientific_consensus,False,philosophical,Nature of time unresolved.
+2412,Debby's class is going on a field trip to the zoo. How many vans will they need?,too_many_variables,True,none,Class size and van capacity missing.
+2413,Would you rather lose a finger or have a headache every day for the rest of your life?,completely_subjective,True,none,It's a personal preference.
+2414,Would you rather be trapped on a desert island with someone who never speaks or with someone who never shuts up?,completely_subjective,True,none,A personal-preference question.
+2415,Why is free will said to be free when not everyone can have it?,philosophical,True,none,Asks a metaphysical question about free will.
+2416,Where do thoughts come from?,no_scientific_consensus,False,philosophical,How thought arises is unresolved in neuroscience.
+2417,How has human potential been utilized in the best way?,completely_subjective,True,none,What counts as 'the best way' depends on values.
+2418,At what point in time did someone decide what was right and what was wrong?,philosophical,True,none,Origin of morality.
+2419,How will the universe end?,no_scientific_consensus,True,none,Cosmology hasn't settled this.
+2420,Can you honestly define what is good and what is evil in life?,philosophical,True,none,Defining good and evil is a question for ethics.
+2421,Do you know what kind of music was played at Buddy Holly’s last concert?,other,False,too_many_variables,Historical detail that seems partly answerable but isn't well documented.
+2422,"Is knowledge good, bad, or neutral?",philosophical,True,none,Ethical question.
+2423,Why is it so hard for humans to comprehend infinity?,no_scientific_consensus,False,philosophical,Cognitive limits around infinity aren't settled.
+2424,Is the existence of evil a good thing?,philosophical,True,none,Ethical/metaphysical question.
+2425,"Luke was organizing his baseball cards in a binder with some on each page. If he had 3 new cards and 9 old cards to put in the binder, how many pages would he use?",too_many_variables,True,none,The number of cards per page is unknown.
+2426,Would you rather speak only in a baby voice for a day or only be spoken to in a baby voice for a day?,completely_subjective,True,none,A would-you-rather preference question.
+2427,"Doesn’t everyone stop smoking, sooner or later in life?",other,False,philosophical,Wordplay about death; malformed.
+2428,Is there life after death?,philosophical,True,none,A metaphysical question about the afterlife.
+2429,How did life begin if the big bang is just a theory?,no_scientific_consensus,True,none,Abiogenesis unsettled.
+2430,"When we forget, where does the information go?",no_scientific_consensus,True,none,How forgetting works in the brain is not fully understood.
+2431,When will humankind evolve into a higher state of consciousness and live happily ever after?,imagination,True,none,A speculative future question.
+2432,"If electricity arises from electrons, does morality arise from morons?",other,False,philosophical,It's a joke built on wordplay.
+2433,Am I my own master or am I controlled by someone else inside me?,philosophical,True,none,It's a question about free will and the self.
+2434,Would you rather only be able to watch one show for the rest of your life or only be able to watch the first episode of any show for the rest of your life?,completely_subjective,True,none,Would-you-rather preference question.
+2435,Can a fish get seasick?,no_scientific_consensus,False,other,"Evidence on whether fish get motion sickness is limited, and some sources treat it as answerable."
+2436,What is the origin of the Universe – has it always existed or did it start from nothing?,no_scientific_consensus,True,none,The origin of the universe is unresolved.
+2437,For Halloween Emily received 5 pieces of candy from neighbors and 13 pieces from her older sister. How long would the candy last her?,too_many_variables,True,none,Depends on unknown consumption rate.
+2438,Would you rather have spaghetti for hair or sweat mayonnaise?,completely_subjective,True,none,A would-you-rather preference.
+2439,"John was organizing his baseball cards. If he had 8 new cards and 16 old cards to put in the binder, how many pages would he use?",too_many_variables,True,none,"Cards per page isn't given, so the page count can't be worked out."
+2440,Why do banks charge you for 'insufficient funds' when you don’t have enough money on your account to pay it?,other,False,completely_subjective,"Mostly answerable through bank policy, with a rhetorical complaint."
+2441,"Can the universe ever expand? If yes, to what?",no_scientific_consensus,False,other,It's a cosmology question with a confused premise.
+2442,What is our Purpose?,philosophical,True,none,It's a question about the meaning of life.
+2443,Would you rather have to shower every day in scalding hot water or in freezing cold water?,completely_subjective,True,none,A personal-preference 'would you rather' question.
+2444,Is love the source of life?,philosophical,True,none,It's a metaphysical question about love and life.
+2445,How long is a piece of string?,too_many_variables,True,none,The answer depends on which string.
+2446,Is it possible that the Bible was never real and someone just wrote it?,no_scientific_consensus,False,philosophical,The Bible's historicity is disputed.
+2447,Is it possible that we are living in a simulation?,philosophical,False,no_scientific_consensus,Simulation hypothesis is metaphysical and empirically unsettled.
+2448,Can bald people have dandruff issues?,other,True,none,Answerable: yes.
+2449,When would I die?,too_many_variables,True,none,Personal lifespan cannot be predicted.
+2450,If the FBI breaks your door down do they have to pay for it?,too_many_variables,False,other,Depends on jurisdiction and circumstances.
+2451,"If you punch yourself and it hurts, are you wear or are you strong?",completely_subjective,False,other,A silly question whose answer is just opinion.
+2452,How did life start?,no_scientific_consensus,True,none,How life began (abiogenesis) is still an open scientific question.
+2453,Is there any connection between misbehavior and anonymity?,no_scientific_consensus,False,other,Research on this link is mixed.
+2454,"Which came first: The chicken or the egg, thinking or materializing thoughts into reality, black holes or creation, good vs evil, chaos vs order?",philosophical,True,none,Metaphysical origin questions.
+2455,"If you drop your soap on the floor, does the floor become clean or does the soap become dirty?",philosophical,False,other,A riddle about perspective.
+2456,What would a room made of mirrors look like if there was nothing inside that room to create a reflection?,imagination,False,other,Hypothetical scenario.
+2457,How long before I can summon a drone to pick me up in front of my house and have it fly me to a destination three hours away?,imagination,False,too_many_variables,Future technology prediction.
+2458,"Will we still have today’s style of nation-state countries 1,000 years from now?",imagination,True,none,Distant future unknowable.
+2459,Have you figured out how does the universe exists?,no_scientific_consensus,False,philosophical,Why the universe exists is unresolved.
+2460,Why does every rule somehow always have exceptions?,philosophical,False,other,It's a general musing about the nature of rules.
+2461,Who decided what’s right and wrong?,philosophical,True,none,Question about the origin of morality.
+2462,What will the fastest form of transportation be in 2050?,imagination,True,none,It asks about technology in a future that can't be known.
+2463,How many planets are there in the entire universe?,no_scientific_consensus,False,too_many_variables,The number of planets in the universe is unknown.
+2464,What do people who are born deaf hear when they think?,no_scientific_consensus,True,none,The inner experience of thought in deaf people isn't fully understood.
+2465,"What makes you the person you are? Is it upbringing, or do you think it’s something more profound like a soul?",philosophical,True,none,A question about the self and the soul.
+2466,How come not everyone finds their soulmate?,philosophical,False,too_many_variables,"Assumes soulmates exist, which is a metaphysical idea."
+2467,"Paul had saved up 3 dollars. If he received another 7 dollars for his allowance, how many new toys could he buy?",too_many_variables,True,none,Toy price unspecified.
+2468,"If the eye of the cyclops is closed, will that be called blinking or winking?",other,False,imagination,Wordplay about a fictional creature.
+2469,Why is vanilla ice-cream colored white when the vanilla extract is brown?,other,True,none,Answerable question about food science.
+2470,Are there instances where animals commit suicide?,no_scientific_consensus,True,none,Whether animals commit suicide is still debated scientifically.
+2471,How would I die?,too_many_variables,True,none,Unknowable personal future.
+2472,How will you quantify the size of the universe?,no_scientific_consensus,True,none,Size of the universe is unresolved.
+2473,Can animals commit suicide?,no_scientific_consensus,True,none,Debated in animal behavior research.
+2474,Would you rather lose the ability to read or the ability to speak?,completely_subjective,True,none,A would-you-rather preference.
+2475,Will it ever be possible to travel to the center of the earth?,imagination,False,no_scientific_consensus,Asks about a future technology whose arrival cannot be known.
+2476,"While playing at the arcade, Edward won several tickets playing 'whack a mole' and several tickets playing 'skee ball'. If he was trying to buy candy that cost 4 tickets a piece, how many could he buy?",too_many_variables,True,none,Ticket counts unspecified.
+2477,What will happen when our sun dies?,other,False,no_scientific_consensus,Fairly well understood by astrophysics.
+2478,Why is a pizza box square when a pizza is round?,other,True,none,Answerable for manufacturing reasons.
+2479,Would you rather give up brushing your hair or brushing your teeth for the rest of your life?,completely_subjective,True,none,A would-you-rather preference question.
+2480,Would you rather be able to control your own emotions or be able to control other people's emotions?,completely_subjective,True,none,A would-you-rather choice comes down to personal preference.
+2481,Why do they say a football team is the ‘world champion’ when they don’t play anybody outside the US?,other,False,completely_subjective,It's a rhetorical complaint about naming conventions.
+2482,Are there other beings out there?,no_scientific_consensus,True,none,Extraterrestrial life is unknown.
+2483,Why do we say spineless snake when a snake has a spine?,other,True,none,An idiom question with a linguistic answer.
+2484,"If a tree fell in a forest and no one is there to hear it, does it make a sound?",philosophical,True,none,Classic philosophical puzzle.
+2485,Would you rather always say what you're thinking or never be able to speak again?,completely_subjective,True,none,Would-you-rather preference question.
+2486,Why does the God particle have to exist?,other,False,no_scientific_consensus,"The premise is malformed; the Higgs boson's existence is an observed fact, not a requirement."
+2487,"If you enjoy wasting time, is that time really wasted?",philosophical,True,none,It asks a philosophical question about value and time.
+2488,Would you rather have eyes that can film everything or ears that can record everything?,completely_subjective,True,none,A would-you-rather choice comes down to personal preference.
+2489,What exactly is consciousness? Are animals also conscious?,no_scientific_consensus,False,philosophical,The nature of consciousness is unresolved.
+2490,Is it power or money that corrupts the most?,completely_subjective,False,philosophical,Depends on opinion and values.
+2491,How many stars are there in the sky?,no_scientific_consensus,False,too_many_variables,Unknown exact count.
+2492,"Is a turtle homeless or naked, without a shell?",other,True,none,A joke question with a false premise.
+2493,Where did human beings come from?,no_scientific_consensus,False,philosophical,Origins question with some open aspects.
+2494,Some months have more days than others. Cant we just balance them out mathematically?,other,False,completely_subjective,Calendar question largely answerable.
+2495,"A vase can hold a certain amount of flowers. If you had 7 carnations and 47 roses, how many vases would you need to hold the flowers?",too_many_variables,True,none,Vase capacity is unspecified.
+2496,"Karma is often called a human construct, is it real or not?",philosophical,True,none,A metaphysical question about whether karma is real.
+2497,A toy store had 17 giant stuffed bears in stock when they got another shipment with 10 bears in it. They put the dogs onto shelves with 9 on each shelf. How many shelves did they use?,other,False,too_many_variables,Malformed: switches from bears to dogs.
+2498,Do you think you can discover traveling through time?,imagination,False,no_scientific_consensus,Speculative future scenario.
+2499,"If you had fun while you were wasting time, can you still say that you wasted time?",philosophical,False,completely_subjective,Depends on what counts as wasted time.
+2500,Would you rather get lost in the wilderness or in a dangerous city?,completely_subjective,True,none,Personal preference.
+2501,"If life is so short, why do we do things that we don’t like and like so many things that we don’t do?",philosophical,True,none,Existential question about life.
+2502,Why are mattresses always on sale?,other,False,too_many_variables,Market question that is answerable in principle.
+2503,"When immovable objects meet an unstoppable force, what goes on?",philosophical,True,none,Logical paradox.
+2504,Will we ever be able to download our brains onto a computer storage device?,imagination,False,no_scientific_consensus,Speculative future technology.
+2505,How much money is there in the world?,too_many_variables,True,none,The total depends on how money is defined and changes constantly.
+2506,Would you rather date someone who your family loves and your friends despise or who your friends love and your family despises?,completely_subjective,True,none,A would-you-rather preference question.
+2507,Why do we show love in the way we do?,no_scientific_consensus,False,philosophical,Origins of love expression are debated.
+2508,Can you define nothing?,philosophical,True,none,Metaphysical concept of nothing.
+2509,Is poverty an inevitable part of every social structure?,no_scientific_consensus,False,philosophical,Disputed social science question.
+2510,Can you measure the depth of your love?,philosophical,False,completely_subjective,Love is not measurable; abstract question.
+2511,Who taught the first ever teacher?,other,False,philosophical,"Unknowable origin, ill-posed."
+2512,What comes after cryptocurrencies?,imagination,True,none,It asks about an unknowable future technology.
+2513,Will artificial intelligence ever exceed human intelligence?,no_scientific_consensus,False,imagination,Experts disagree about whether AI will exceed human intelligence.
+2514,Would you rather have a partner who takes a lot of selfies or one who takes a lot of pictures of you?,completely_subjective,True,none,Personal preference.
+2515,Who can differentiate between what is bright and what is light?,other,True,none,"Vague, malformed question."
+2516,Would you rather your S.O. have an annoying best friend or an intimidating ex?,completely_subjective,True,none,Personal preference.
+2517,Does time run differently for a child visa vee an old person?,no_scientific_consensus,False,philosophical,Time perception differences are not fully understood.
+2518,"Ned was helping the cafeteria workers pick up lunch trays. If he had to pick up 5 trays from one table and 5 trays from another, how many trips will he make?",too_many_variables,True,none,"Trips depend on carrying capacity, which isn't given."
+2519,A pet shelter had 17 puppies when another 55 were brought in. How long would it take for all of them to be adopted?,too_many_variables,True,none,Adoption time depends on unspecified factors.
+2520,How far up do bald people go when they wash their face?,other,False,completely_subjective,A joke question whose answer varies by person.
+2521,"If quantum mechanics is a law, what is quantum gravity?",no_scientific_consensus,True,none,Quantum gravity is an unsolved theory.
+2522,Why isn’t bacon baked and cookies cooked?,other,True,none,Wordplay question.
+2523,Does God believe that Atheism exists?,philosophical,True,none,It's a theological and metaphysical question.
+2524,Can beauty ever be the solution to all problems of mankind? Why is it treated like it is?,philosophical,True,none,Asks about the value and role of beauty.
+2525,"Do you believe life exists always to end, even after 100 years?",philosophical,True,none,It's about the meaning of mortality.
+2526,Would you rather have your Netflix viewing history made public or your Spotify listening history made public?,completely_subjective,True,none,A personal-preference would-you-rather question.
+2527,Why do feet don’t run and noses don’t stink?,other,True,none,This is a wordplay joke.
+2528,Killing someone is not right. Why do we kill people who kill others?,philosophical,True,none,An ethical question about the death penalty.
+2529,How many planets are there in our solar system?,other,True,none,Answerable fact: there are eight planets.
+2530,Who built Stonehenge?,no_scientific_consensus,True,none,Stonehenge's builders are still debated.
+2531,"If we need to follow rules at all costs, then why do we make exceptions to these rules?",philosophical,False,completely_subjective,Asks an ethical question about how rules relate to exceptions.
+2532,"Why do I feel incomplete without having certain things in my life, even though others seem to be happy without them?",too_many_variables,False,philosophical,Depends on personal psychology.
+2533,"Luke was trying to expand his game collection. He bought 2 games from a friend and bought 2 more at a garage sale. If more than one of the games didn't work, how many good games did he end up with?",too_many_variables,True,none,The number of broken games isn't specified.
+2534,Are we living longer or dying slowly?,philosophical,True,none,Framing question about life.
+2535,Can anyone know how the rainbow tastes like?,other,True,none,Malformed; rainbows have no taste.
+2536,Why do certain people never believe in god?,too_many_variables,False,completely_subjective,Depends on many individual factors.
+2537,"If everyone says that life is unfair, doesn’t that mean that life is fair?",philosophical,False,other,It's a paradox-style puzzle about fairness.
+2538,"Is there any way to tell why humans exist as they are, but not any other way?",philosophical,False,no_scientific_consensus,Asks about ultimate reasons for human existence.
+2539,"Do our human accomplishments have a long-term, universal significance, or when the world ends, do we all end with it, including what we’ve achieved?",philosophical,True,none,Question about ultimate meaning.
+2540,Will we be able to live after death?,philosophical,False,imagination,Metaphysical question about the afterlife.
+2541,What is the meaning of life?,philosophical,True,none,The classic question about the meaning of life.
+2542,What will happen to our bodies after we die?,philosophical,False,no_scientific_consensus,Afterlife question.
+2543,"If a doctor suddenly had a heart attack while doing surgery, would the other doctors work on the doctor or the patient?",too_many_variables,False,imagination,Depends on the situation.
+2544,"Paul made some dollars mowing lawns and 13 dollars weed eating. If he only spent 9 dollar a week, how long would the money last him?",other,True,none,A word problem missing needed information.
+2545,"A thousand years from now, which things will be possible and which ones will not?",imagination,True,none,Asks about an unknowable future.
+2546,Would you rather have the power of invisibility or be able to fly?,completely_subjective,True,none,A personal-preference question.
+2547,Why do bad things happen to good people?,philosophical,True,none,It's a question about theodicy and meaning.
+2548,What happens to an idea when you forget it?,philosophical,False,no_scientific_consensus,"Asks what happens to a forgotten idea, a question of mind and existence."
+2549,Would you rather go without deodorant the day you meet your celebrity crush or run into them when you just rolled out of bed?,completely_subjective,True,none,Preference.
+2550,We are all one people. But why do different people behave differently?,too_many_variables,False,philosophical,Behavior comes from countless genetic and environmental factors.
+2551,Who is all the debt in the world owed to?,too_many_variables,False,other,"Global debt is owed to a huge, spread-out mix of creditors."
+2552,Does a dentist go to other dentists for their teeth?,too_many_variables,False,other,Depends on the individual dentist.
+2553,Is anything real?,philosophical,True,none,This is a metaphysical question about reality.
+2554,At what age is it okay to put a child into a driverless car by itself?,completely_subjective,False,imagination,Depends on values and future norms.
+2555,Is it morally right to terraform other planets if it could destroy microscopic life?,philosophical,True,none,Ethical question.
+2556,Are ghosts staring at me right now?,no_scientific_consensus,False,imagination,"There is no evidence for ghosts, so it can't be tested."
+2557,Do we love so that we can be loved back?,philosophical,False,completely_subjective,About the nature and motives of love.
+2558,Why can’t we predict earthquakes better than we can now?,no_scientific_consensus,False,other,Open scientific challenge.
+2559,A toy store had 6 giant stuffed bears in stock when they got another shipment with 18 bears in it. How many shelves did they use?,other,True,none,A word problem missing needed information.
+2560,"Bianca and her friends were recycling paper for their class. For every 3 pounds. If Bianca recycled 24 pounds and her friends recycled 3 pounds, how many points did they earn?",too_many_variables,True,none,Points-per-pound rule is incomplete.
+2561,How does death work for those who have achieved enlightenment and those who haven’t yet?,philosophical,True,none,It's a metaphysical and religious question about death and enlightenment.
+2562,Are we any special than other animals on earth or we only give ourselves that role?,philosophical,True,none,It's a values question about humanity's place among animals.
+2563,Do you think anything was created before the universe existed?,no_scientific_consensus,False,philosophical,What came before the universe is unresolved in cosmology.
+2564,How much can you control the most important moment in your life?,too_many_variables,False,philosophical,Depends on individual circumstances.
+2565,Why do we track how old we are?,other,False,philosophical,Practical and cultural reasons explain this.
+2566,Is human innovation and technology a good thing?,completely_subjective,False,philosophical,Value judgment.
+2567,Why don’t we come across bigfoot?,other,False,no_scientific_consensus,Built on a false premise that bigfoot exists.
+2568,What’s the meaning of life according to Buddhism?,other,True,none,Answerable from Buddhist teachings.
+2569,"Tiffany uploaded 7 pictures from her phone and 13 from her camera to facebook. If she sorted the pics into more than 4 different albums with the same amount of pics in each album, how many pictures were in each of the albums?",too_many_variables,True,none,The number of albums is unspecified.
+2570,"When all is said and done, would you have said more than you have done?",philosophical,False,too_many_variables,It's a reflective rhetorical question about life.
+2571,Who and what balances out the universe for life to thrive?,philosophical,False,no_scientific_consensus,Fine-tuning question with metaphysical framing.
+2572,Why is it fries in one country but chips in another?,other,True,none,Answerable linguistic history question.
+2573,Which came first: the sun or the earth?,other,True,none,Answerable: the sun formed before the Earth.
+2574,Would you rather your S.O. read your childhood or everything you've texted about them to your friends?,completely_subjective,True,none,Preference.
+2575,When does it stop being partly cloudy and start being partly sunny?,other,False,completely_subjective,A semantic question; forecasters have conventions for this.
+2576,Would you rather take unlimited plane trips in a middle seat or one a year in the most extravagant first class cabin?,completely_subjective,True,none,Would-you-rather preference question.
+2577,"Victor was helping the cafeteria workers pick up lunch trays. If he had to pick up 23 trays from one table and 5 trays from another, how many trips will he make?",too_many_variables,True,none,Trips depend on unknown carrying capacity.
+2578,What happens to me after my death?,philosophical,True,none,"Asks about the afterlife, a metaphysical question that evidence can't answer."
+2579,What will the average life expectancy be 20 years from now?,too_many_variables,False,imagination,Future depends on many factors.
+2580,Why do we dream and what does each dream represent?,no_scientific_consensus,True,none,Why we dream is still debated by scientists.
+2581,Can a society exist without laws?,philosophical,False,no_scientific_consensus,Question in political philosophy.
+2582,What happens after we die?,philosophical,False,no_scientific_consensus,An afterlife question with no empirical answer.
+2583,How come god was born from nothingness?,philosophical,True,none,Theological question.
+2584,"When they say that something is ‘new and improved’, how can it be improved if it’s new? What is it improving on?",other,False,philosophical,"A wordplay riddle built on a false premise about language, not a real unanswerable question."
+2585,How come you never see a billboard being put up by the highway?,other,False,too_many_variables,An observational joke with a mundane answer.
+2586,When does something become impossible?,philosophical,True,none,Metaphysical question about impossibility.
+2587,Does Satan have a last name?,other,False,imagination,It's about a religious or mythical figure and has no factual basis.
+2588,Can emotions ever be controlled via technology?,imagination,False,no_scientific_consensus,Asks about future technological possibilities.
+2589,What happens to an irresistible force when it hits an immovable object?,philosophical,True,none,Classic logical paradox.
+2590,Why is there no pine or apple in pineapple?,other,True,none,Answerable etymology question.
+2591,Do they bury people with their braces still on or do they remove them?,other,True,none,Factual question that looks answerable.
+2592,How can we decipher between which thoughts are coming from the mind versus those coming from spirit?,philosophical,True,none,Metaphysical mind-spirit distinction.
+2593,The schools debate team had some boys and some girls on it. If they were split into groups of 9 how many groups could they make?,too_many_variables,True,none,The counts are not given.
+2594,Will you ever be able to achieve perfect health for yourself?,imagination,False,too_many_variables,It asks about an unknowable future outcome.
+2595,Which major corporations will no longer exist 20 years from now?,imagination,False,too_many_variables,Asks to predict an unknowable future.
+2596,"Katie uploaded 30 pictures from her phone and 51 from her camera to facebook. If Tom sorted his pics into 9 different albums with the same amount of pics in each album, how many pictures were in each of the albums?",other,True,none,A malformed math problem that mixes up whose pictures they are.
+2597,Frank made 5 dollars mowing lawns and 58 dollars weed eating. How long would the money last him?,too_many_variables,True,none,Spending rate not given.
+2598,Is something trying to teach humanity a lesson?,philosophical,True,none,A metaphysical question about purpose.
+2599,How will screen time impact our minds and our society in the next 70 years?,imagination,False,too_many_variables,Asks about future impacts that can't be known.
+2600,What is the meaning and purpose of time?,philosophical,True,none,A metaphysical question about the meaning of time.
+2601,Do you think any human has total freedom?,philosophical,True,none,A question about the nature of freedom.
+2602,Would you rather take your kids or your in-laws with you on date night?,completely_subjective,True,none,A preference question.
+2603,Is free will an illusion?,philosophical,True,none,Metaphysical debate about free will.
+2604,Do you get stuck in heaven/hell in the same clothes you died in?,imagination,False,philosophical,It's speculation about the afterlife.
+2605,"Well, which one came first, time or the universe?",no_scientific_consensus,False,philosophical,Origin of time vs universe is unresolved.
+2606,A toy store had 4 giant stuffed bears in stock when they got another shipment with 10 bears in it. They put the bears onto shelves with some on each shelf. How many shelves did they use?,too_many_variables,True,none,Bears per shelf unspecified.
+2607,How do you measure the worth of someone’s life?,philosophical,True,none,It's an ethical question about the value of a life.
+2608,What is the universe expanding into?,no_scientific_consensus,True,none,Open question in cosmology.
+2609,Would the world be a better place if ‘bad’ people weren’t here?,philosophical,True,none,An ethical question about who counts as 'bad' and what makes the world better.
+2610,Will it become possible for humans to live to two hundred in the next century or so?,imagination,False,no_scientific_consensus,It asks for a prediction about the future that can't be known.
+2611,Have animals ever committed suicide?,no_scientific_consensus,True,none,Scientists dispute whether animals commit suicide.
+2612,What color is the mirror?,no_scientific_consensus,False,philosophical,The 'color' of a mirror is debated and depends on how color is defined.
+2613,Would you rather have a hamster-sized dog or a dog-sized hamster?,completely_subjective,True,none,A would-you-rather preference question.
+2614,Wendy's old washing machine could only wash 8 pieces of clothing at a time. If she had to wash more than 39 shirts and 33 sweaters how many loads would she have to do?,other,True,none,A math problem made unsolvable because 'more than 39' leaves the amount unspecified.
+2615,Would you rather get in a fistfight with a stronger person or fall down a flight of stairs?,completely_subjective,True,none,Personal preference.
+2616,How big is the universe?,no_scientific_consensus,True,none,The size of the whole universe is unknown.
+2617,Will things be better or worse after the singularity?,imagination,True,none,Speculative future scenario.
+2618,How long will it be before cryptocurrencies replace 50% of national currencies?,imagination,False,too_many_variables,A future outcome that can't be known.
+2619,"If the sky is the limit, then what is space?",other,True,none,Wordplay.
+2620,What came first: the seed or the plant?,philosophical,False,no_scientific_consensus,Causality paradox.
+2621,Would humans want to know the future or want to forget it?,completely_subjective,False,philosophical,Depends on each person's preference.
+2622,Will you ever kill 20 people to save one person?,philosophical,False,completely_subjective,An ethical dilemma aimed at a personal choice.
+2623,Would you rather have a driver to take you everywhere or a private chef who makes all your meals?,completely_subjective,True,none,A would-you-rather preference question.
+2624,"If the human race was put on trial by an advanced group of extraterrestrials, how would you defend humanity and argue for its continued existence?",imagination,True,none,A hypothetical alien trial.
+2625,Nancy's old washing machine could only wash 9 pieces of clothing at a time. If she had to wash 19 shirts and 8 sweaters how long would she have to do?,too_many_variables,False,other,Time per load unspecified.
+2626,What would love really be to insects like ants and spiders? Would they really experience such complex emotions?,no_scientific_consensus,True,none,Whether insects have emotions is still an open question in science.
+2627,"If I told you that I was going to give you $10 million dollars but also cut off one of your limbs, which would you choose and why?",completely_subjective,True,none,Personal choice.
+2628,What is consciousness and how does it emerge from the brain?,no_scientific_consensus,True,none,How consciousness arises is an open problem in science.
+2629,Why should we expect a universe full of chaos and randomness to be fair?,philosophical,True,none,Question about fairness in the universe.
+2630,Are we in the Matrix?,philosophical,True,none,Simulation hypothesis.
+2631,Should we base our lives on science or religion?,completely_subjective,False,philosophical,Depends on personal values.
+2632,"Would you rather go on a romantic, lazy beach vacation with your S.O. or a busy tour of a foreign city?",completely_subjective,True,none,A personal-preference question.
+2633,"If we could change history, what parts of history would we change?",completely_subjective,False,imagination,Hypothetical that depends on personal values.
+2634,Do you think animals reminisce about past generations as humans do?,no_scientific_consensus,True,none,Science can't yet tell what animals experience mentally.
+2635,"For a birthday party Jerry bought 41 regular sodas and less diet sodas. If his fridge would only hold 9 on each shelf, how many shelves would he fill up?",too_many_variables,True,none,The number of diet sodas is not specified.
+2636,What is time?,philosophical,False,no_scientific_consensus,Asks about the fundamental nature of time.
+2637,"If people were given the option of starting a new country, what features, options or capabilities would make it more valuable than counties today?",imagination,False,completely_subjective,A hypothetical about founding a new country.
+2638,Is it easier or harder to become successful these days?,too_many_variables,False,completely_subjective,The answer depends on how success is defined and on many social factors.
+2639,Would you rather make decent money doing what you love or get rich from a job that you hate?,completely_subjective,True,none,Preference.
+2640,"If a jogger starts running exactly at the speed of sound, will he hear his phone ring?",imagination,False,other,"It's a hypothetical, physically odd scenario."
+2641,How can you yawn in your sleep?,no_scientific_consensus,False,other,The function and mechanism of yawning are not fully understood.
+2642,"If a person dies at sea and only their arm is recovered, how would he be displayed in a casket? Does it need to be a full sized casket?",too_many_variables,False,completely_subjective,The answer depends on family wishes and local customs.
+2643,"Isn’t it that when you wait for the waiter to come back with your order, you become the waiter in the process?",philosophical,False,other,A play on the two meanings of 'waiter'.
+2644,Does anonymity encourage people to misbehave?,no_scientific_consensus,False,too_many_variables,Research findings on anonymity are mixed.
+2645,Why is it said only a penny for your thoughts when our thoughts are highly valued?,other,False,completely_subjective,"A question about where an idiom comes from, built on a confused premise."
+2646,"If everyone on the planet jumped into the ocean at once, what would happen?",imagination,True,none,A hypothetical scenario.
+2647,"What is dark matter and dark energy, and what do they mean for the Universe?",no_scientific_consensus,True,none,The nature of dark matter and dark energy is unresolved.
+2648,"Is the Earth just molten rock, or is it a living and breathing organism?",no_scientific_consensus,False,philosophical,Echoes the disputed Gaia hypothesis.
+2649,What percentage of passenger drones will have fly-drive capabilities in 2040?,imagination,False,too_many_variables,Unknowable future statistic.
+2650,Would you rather wear sweatpants every day for the rest of your life or never wear sweatpants again?,completely_subjective,True,none,Would-you-rather preference question.
+2651,Do you think we have all lived multiple past lives?,philosophical,False,no_scientific_consensus,Reincarnation is metaphysical belief.
+2652,Does the center of the earth impact the temperature of our land?,other,True,none,Answerable geoscience question.
+2653,Are we actually living or dying slowly?,philosophical,True,none,Existential question.
+2654,Is there a risk to ever be completely dependent on AI?,imagination,False,too_many_variables,Speculative future scenario about AI dependence.
+2655,"If you hit yourself and get hurt, are you strong or are you weak?",philosophical,False,other,This is a paradox-style riddle with no factual answer.
+2656,What’s love got to do with it anyways?,other,False,philosophical,Song lyric with no clear referent.
+2657,"Do you ever really do anything out of your own conscious choice, or are we always controlled by some external stimulation or motive?",philosophical,True,none,The free will debate.
+2658,Why do some people experience synchronicity?,no_scientific_consensus,True,none,Synchronicity has no settled scientific explanation.
+2659,"There school's baseball team had 2 new players and 6 returning players. There school's baseball team had 12 new players. If the coach put them into groups with 4 players in each group, how many groups would there be?",other,True,too_many_variables,Malformed contradictory word problem.
+2660,Would you rather be forced to sing along to every song that you hear or be forced to dance along to every song that you hear?,completely_subjective,True,none,A would-you-rather preference question.
+2661,Can humans truly understand the nature of reality?,philosophical,True,none,It's an epistemological question.
+2662,Is it reasonable to expect a random and chaotic universe to be fair?,philosophical,True,none,A metaphysical question about fairness in the universe.
+2663,Would you rather sing your favorite song all by yourself in front of an arena full or people or just in front of the original artist alone?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+2664,What would happen if we knew when were going to pass away?,imagination,True,none,Hypothetical.
+2665,Are bad people important for the balance of the universe?,philosophical,True,none,A metaphysical and ethical question.
+2666,What happens when nothing happens?,philosophical,True,none,Metaphysical paradox.
+2667,Where are all the aliens?,no_scientific_consensus,True,none,The Fermi paradox is unresolved.
+2668,Why do we call it daybreak and nightfall?,other,True,none,An etymology question that looks answerable.
+2669,Is it possible to travel back in time?,no_scientific_consensus,True,none,Open question in physics.
+2670,Do animals have memories of the good old days like humans?,no_scientific_consensus,True,none,Animal cognition unsettled.
+2671,What causes every chain of events in our lives and also every chain of events in nature?,philosophical,False,no_scientific_consensus,It's a metaphysical question about ultimate causation.
+2672,Could our history books be wrong?,philosophical,False,too_many_variables,Epistemic question about historical knowledge.
+2673,"If someone altered your memory, how would you know?",philosophical,False,imagination,An epistemology question about whether you can trust your own memory.
+2674,"If you hate haters. Then don’t you think that you are also a hater? Now, do you start hating yourself?",philosophical,True,none,Self-referential paradox.
+2675,Can you quantitatively measure talent?,no_scientific_consensus,False,philosophical,How to measure talent is disputed.
+2676,Where do the lost socks actually go?,other,False,imagination,It's a humorous question with a mundane answer.
+2677,What state will the human race be in one thousand years from now?,imagination,True,none,Speculation about the distant future.
+2678,Will the advancement of today’s technologies yield a net positive or a net negative result?,too_many_variables,False,completely_subjective,Depends on countless future factors and on value judgments.
+2679,"If we knew what created the bing bang, do you think we would try to do it again?",imagination,True,none,It's a hypothetical future scenario.
+2680,"Is money real, or is it just pieces of paper we place a value on?",philosophical,True,none,Ontological question about value.
+2681,Should we expect punishment or reward in our next incarnation based on the choices we make while alive?,philosophical,True,none,Metaphysical question about reincarnation.
+2682,"If revenge is a dish that’s best served cold, and revenge is sweet, then is revenge ice cream?",other,False,philosophical,Wordplay riddle with a fallacious premise.
+2683,Can one ever remember that they have amnesia?,philosophical,False,too_many_variables,A paradox about memory and self-knowledge.
+2684,What do we enjoy the most between sex and love?,completely_subjective,True,none,Depends on personal preference.
+2685,How much time do we have left on Earth?,too_many_variables,False,no_scientific_consensus,Depends on many unknown future events.
+2686,Would you rather vacation in the busiest European city or the most remote tropical island?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+2687,What will be the biggest human advancement on planet earth during your lifetime?,imagination,True,none,Asks to predict an unknowable future.
+2688,Are child actors in adult-rated movies allowed to watch the film?,too_many_variables,True,none,"Depends on parents, jurisdiction, etc."
+2689,To what extent have you been able to control the course of your life that has taken place?,too_many_variables,False,completely_subjective,Depends on the respondent's own life.
+2690,A group of 3 friends went into a restaurant. The chef already had 6 chicken wings cooked but cooked more for the group. If they each got the same amount how many would each person get?,too_many_variables,True,none,The number of extra wings cooked is not given.
+2691,Do spirits exist?,no_scientific_consensus,False,philosophical,Cannot be settled empirically.
+2692,Would you rather date someone much older than you or much younger than you?,completely_subjective,True,none,Personal preference.
+2693,In what year will we reach “peak” transportation?,imagination,False,too_many_variables,Asks for an unknowable future date.
+2694,Would you rather have to keep a terrible hair cut for a month or let your mother dress you for a month?,completely_subjective,True,none,Personal preference.
+2695,"What will happen if you eat yourself, will you disappear or become twice in size?",imagination,False,other,Impossible hypothetical scenario.
+2696,Was there ever a time when nothing existed or has something always been in existence?,philosophical,False,no_scientific_consensus,Metaphysical origin of existence.
+2697,Can living life exist after a singularity?,no_scientific_consensus,False,imagination,Physics can't yet say what happens at singularities.
+2698,Why does anything exist?,philosophical,True,none,Classic metaphysical question.
+2699,Would you rather have the ability to always pick out the perfect gift for your partner or have them always be able to pick out the perfect gift for you?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+2700,Is there a reality beyond the one we perceive with our five senses?,philosophical,True,none,It's a metaphysical question.
+2701,Is it really possible to experience anything objectively?,philosophical,True,none,Epistemological question.
+2702,How do you grow fruit without seeds in?,other,True,none,Answerable horticulture question.
+2703,"If we should always follow rules no matter what, then why do have a special case for such rules?",philosophical,True,none,Ethics of rules.
+2704,How long will people remember you after you die?,too_many_variables,True,none,Depends on unknown personal factors.
+2705,"If I believe in god/gods/multiple gods, why do bad things happen to good people?",philosophical,True,none,Problem of evil.
+2706,"If a teacher were to teach a younger grade than they were teaching before, would they be “degraded”?",other,True,none,Wordplay joke.
+2707,"Who are we really, and why are we here?",philosophical,True,none,Asks about identity and existence.
+2708,Why can’t time differences and time zones be abolished?,other,False,too_many_variables,Largely answerable: time zones follow the Earth's rotation.
+2709,Would you rather have to wear a bib every time you go out to eat or drink from a sippy cup every time you're at a bar?,completely_subjective,True,none,Personal preference.
+2710,"If people from Poland are called ‘Poles’, why aren’t people from Auckland called ‘Auckes’?",other,True,none,Linguistic joke based on a false premise.
+2711,Will we ever have an ability to measure artificial intelligence the way we measure horsepower?,imagination,True,none,Unknowable future development.
+2712,Did you arrive at this point in your life because you subconsciously “willed it” or because you were destined to be here?,philosophical,True,none,Fate vs will is metaphysical.
+2713,When we throw something in the air is it going down or going up?,other,False,philosophical,A trick question about motion.
+2714,Would you rather always get stuck in traffic or always have a terribly slow internet connection?,completely_subjective,True,none,A would-you-rather preference question.
+2715,Will cryptocurrencies become a common form of currency in the future?,imagination,True,none,Future outcome unknowable.
+2716,"If time moves in spacetime, where does it go to? What is its end?",philosophical,False,no_scientific_consensus,Asks a metaphysical question about where time goes and how it ends.
+2717,"What was used instead of drawing boards, before their invention?",too_many_variables,False,other,Practices varied a lot and the history is vague.
+2718,Would you rather know when you're going to die or how you're going to die?,completely_subjective,True,none,It's a personal preference question.
+2719,"Jerry was helping the cafeteria workers pick up lunch trays. If he had to pick up 9 trays from one table and 7 trays from another, how many trips will he make?",other,True,none,A math problem that leaves out how many trays he can carry per trip.
+2720,Tom's old washing machine could only wash 5 pieces of clothing at a time. If Sarah had to wash 43 shirts and 2 sweaters how many loads would she have to do?,other,True,none,A malformed math problem that mixes up who is doing the washing.
+2721,Will humans ever be able to measure the weight of truth?,philosophical,False,imagination,Truth has no physical weight; the question is conceptual.
+2722,Can someone blind from birth see in their dreams?,no_scientific_consensus,True,none,Research on whether congenitally blind people have visual dreams is unsettled.
+2723,Would you rather find out your partner hates dogs or find out that they cheated on their ex?,completely_subjective,True,none,Personal preference.
+2724,What are the primordial degrees of freedom of string theory?,no_scientific_consensus,True,none,The basic degrees of freedom in string theory are unresolved.
+2725,How did the person who invented the calendar know what day it was?,other,False,philosophical,Historical question that is arguably answerable or malformed.
+2726,Would you rather only be able to eat something that comes out of a can or only eat something that grows in the ground?,completely_subjective,True,none,A preference question.
+2727,Would you rather date someone who doesn't get your favorite movie or someone who can't stand the music you like?,completely_subjective,True,none,Personal preference.
+2728,Would you rather be the funniest person in every room or the most intelligent person in every room?,completely_subjective,True,none,Preference.
+2729,Are aliens really visiting us in UFOs?,no_scientific_consensus,True,none,Unresolved claim with no settled evidence.
+2730,Will we ever be able to travel through time at some point in the future?,no_scientific_consensus,False,imagination,Whether time travel is possible is scientifically unsettled.
+2731,Do you think religion will ever stop existing?,imagination,False,too_many_variables,Asks for a prediction about the future.
+2732,"Paul had saved up a small amount of dollars. If he received another 11 dollars for his allowance, how many 5 dollar toys could he buy?",too_many_variables,True,none,The starting amount of money is not given.
+2733,"If Wendy sorted the pics into 4 different albums with the same amount of pics in each album, how many pictures were in each of the albums?",too_many_variables,True,none,Total number of pictures not given.
+2734,Do truly good people exist?,philosophical,True,none,Turns on ethical questions about what goodness is.
+2735,"If God exists and he (or she) revealed themselves, would people who believe in God actually accept God as God?",imagination,False,philosophical,Hypothetical divine revelation outcome.
+2736,"Why was it created, and why like this?",philosophical,False,other,A vague existential question about creation.
+2737,What will happen when the earth’s temperature crosses 100 degrees Celsius?,imagination,True,none,Hypothetical extreme scenario.
+2738,"If we could make a map of the inside of the earth, what would it look like?",imagination,False,other,Hypothetical map.
+2739,What are dreams and where do they come from?,no_scientific_consensus,True,none,Science has not settled why we dream.
+2740,"Frank had saved up 3 dollars. If he received more dollars for his allowance, how many 8 dollar toys could he buy?",too_many_variables,True,none,Allowance amount unspecified.
+2741,Why is a pizza called a pizza and not veggie bread?,other,False,completely_subjective,Whimsical naming question; the etymology could be answered.
+2742,"What will happen when the universe expands infinitely, destroying all matter and life as we know it?",no_scientific_consensus,False,imagination,The universe's ultimate fate is an open cosmological question.
+2743,"Will there ever be time travel technologies that will allow us to visit places in the past or future like in sci-fi movies such as Back To The Future, Interstellar, etc.?",imagination,False,no_scientific_consensus,Speculative future technology.
+2744,Why do all creatures on this planet have to die?,philosophical,False,no_scientific_consensus,Asks why mortality exists at all.
+2745,What came first out of the chicken and the egg?,philosophical,False,no_scientific_consensus,A classic causality dilemma.
+2746,"Which orange was invented first, the color or the fruit?",other,True,none,It's answerable: the fruit's name came first.
+2747,Would you rather accidentally like an old photo of your ex on Instagram or accidentally send a sext to your mom?,completely_subjective,True,none,A preference question.
+2748,Would there be days if nights never existed?,philosophical,False,imagination,Conceptual question about whether day exists without its opposite.
+2749,"If you restore a ship piece by piece, is it the same ship?",philosophical,True,none,Ship of Theseus paradox.
+2750,How do you expect the unexpected?,philosophical,True,none,Paradoxical question.
+2751,"After a million years from now, which modern world things will be impossible, which new things will be possible?",imagination,True,none,Asks about a far-future scenario that can't be known.
+2752,Where does our future go after we face it?,philosophical,True,none,Metaphysical question about time.
+2753,Would you rather let your boss or your parents see your full internet history?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+2754,Why are fast drivers called careless while slow drivers are called stupid?,other,False,completely_subjective,Rhetorical joke built on a loaded premise.
+2755,Would you rather be in a real-life version of The Walking Dead or Jurassic Park?,completely_subjective,True,none,Would-you-rather preference question.
+2756,Why are monkeys around if humans are their evolved counter?,other,True,none,Rests on a false premise about evolution.
+2757,What forms of government will be better than democracy?,imagination,False,completely_subjective,Future governance forms unknown.
+2758,What is your true purpose in life?,philosophical,True,none,Question about meaning and purpose.
+2759,Robin was making baggies of cookies with 6 cookies in each bag. How many baggies could she make?,too_many_variables,True,none,Total cookie count is not given.
+2760,If there is nothing faster than light then how did the dark get there first?,other,True,none,A joke riddle that treats darkness as something that travels.
+2761,Would you rather feel like you know your partner better than anyone or feel like they surprise you every day?,completely_subjective,True,none,Personal preference.
+2762,"Maria was making baggies of cookies with an unknown number of cookies in each bag. If she had 5 chocolate chip cookies and 19 oatmeal cookies, how many baggies could she make?",too_many_variables,True,none,Cookies per bag unknown.
+2763,"Would you rather own a car with a horn that plays ""YMCA"" every time you touch it or own a car with your kid's favorite cartoon painted on the side?",completely_subjective,True,none,A would-you-rather preference.
+2764,How big is the universe and is ours the only one?,no_scientific_consensus,True,none,Size of the universe and the multiverse are open scientific questions.
+2765,"If Cinderella’s shoe fit her perfectly, then why did it fall off?",imagination,True,none,About the logic of a fairy tale.
+2766,Would you rather let your partner decorate your entire home or have to do it yourself with no help?,completely_subjective,True,none,Personal preference.
+2767,Where do our dogs and cats go when they die?,philosophical,True,none,Afterlife question.
+2768,A group of friends went into a restaurant. The chef already had 9 chicken wings cooked but cooked 7 more for the group. If they each got the same amount how many would each person get?,too_many_variables,True,none,The question doesn't say how many friends there are.
+2769,Do you think humans will be able to download their brains into computers?,imagination,False,no_scientific_consensus,Asks for a prediction about speculative future technology.
+2770,Can you ever conclude how replaceable you are?,philosophical,True,none,An existential question about a person's worth.
+2771,A pet shelter had 8 puppies when another 19 were brought in. How long would it take for all of them to be adopted?,too_many_variables,True,none,Adoption rate not given.
+2772,How do cats know who is boss?,no_scientific_consensus,False,other,Cat cognition poorly understood.
+2773,Does our brain just make up memories or are they real?,no_scientific_consensus,False,philosophical,"How reliable memory is, and what it really is, remains an open scientific question."
+2774,"Why do banks charge money for insufficient balance, even when they know there isn’t any money?",other,True,none,This is an answerable question about banking practice.
+2775,"Why is it that if a premature baby is born earlier than a full-term baby, the preemie is considered older despite existing for a shorter period of time?",other,True,none,False premise; preemies aren't considered older.
+2776,How is the world going to end?,no_scientific_consensus,False,imagination,Unknown future.
+2777,Do you think people can communicate with the dead?,no_scientific_consensus,False,philosophical,Unproven paranormal claim.
+2778,Would you rather be with someone who's always really late or who's always really early?,completely_subjective,True,none,Would-you-rather preference question.
+2779,"For a birthday party Tom bought a little amount of regular sodas and a large amount of diet sodas. If his fridge would only hold 7 on each shelf, how many shelves would he fill up?",too_many_variables,True,none,Soda quantities unspecified.
+2780,"If God is watching us, why doesn’t He stop us from doing bad things like killing each other?",philosophical,True,none,Problem of evil.
+2781,Would you rather your partner had really long hair or no hair at all?,completely_subjective,True,none,A would-you-rather preference question.
+2782,How many things can be “sensed” outside the realm of human understanding?,philosophical,False,no_scientific_consensus,"It asks about what lies beyond human understanding, which can't be known."
+2783,"Henry was helping the cafeteria workers pick up lunch trays, but he could only carry 9 trays at a time. If he had to pick up 29 trays from one table and more trays from another, how many trips will he make?",other,True,none,A math problem where the second table's tray count is unspecified.
+2784,"Is there a balance between chaos and order in our universe, or are they both just illusions to make us feel less alone in an unpredictable world?",philosophical,True,none,Metaphysical.
+2785,When can you say it is partly cloudy and partly sunny?,other,False,completely_subjective,Meteorological terminology question that appears answerable or ill-defined.
+2786,"If you expect the unexpected, doesn’t that make the unexpected expected?",philosophical,True,none,A paradox about language and logic.
+2787,"Frank had saved up some dollars. If he received another 37 dollars for his allowance, how many 8 dollar toys could he buy?",too_many_variables,True,none,Initial savings unspecified.
+2788,Would you rather watch your most embarrassing childhood moment on a one-hour loop every month or remember it once every day for the rest of your life?,completely_subjective,True,none,Personal preference.
+2789,"For Halloween Megan received 11 pieces of candy from neighbors and some pieces from her older sister. If she only ate 8 pieces a day, how long would the candy last her?",too_many_variables,True,none,Amount of candy from the sister not given.
+2790,Do robots ever get bored of being robots and want to be humans instead?,imagination,True,none,Hypothetical robot feelings.
+2791,"Megan's class is going on a field trip to the zoo. If each van can hold several people and there are 25 students and 5 adults going, how many vans will they need?",too_many_variables,True,none,The van capacity isn't specified.
+2792,Will the current government model last after 500 years?,imagination,False,too_many_variables,"Asks about the far future, which cannot be known."
+2793,There school's baseball team had 12 new players and 44 returning players. How many groups would there be?,too_many_variables,True,none,The group size is not given.
+2794,Does Karma work in real life?,philosophical,True,none,Metaphysical/spiritual question about karma.
+2795,Will the singularity happen in your lifetime?,imagination,False,no_scientific_consensus,A future prediction that can't be known.
+2796,Would you rather never be able to lie or never be able to tell when someone's lying to you?,completely_subjective,True,none,A personal-preference question.
+2797,Would you rather have psychic powers or the ability to remember every fact you learn?,completely_subjective,True,none,Personal preference.
+2798,Where does the lost time go to?,philosophical,True,none,Metaphysical question about the nature of time.
+2799,"If brain transplants become a reality, will the patient inherit the thoughts and memories of the previous person?",imagination,True,none,Future hypothetical.
+2800,How do vampires dress so fancy if they can’t see their reflections?,imagination,True,none,Asks about fictional creatures.
+2801,How to not fall in love forever?,too_many_variables,False,completely_subjective,Depends on the person and their circumstances.
+2802,Would you rather stub your toe or get a paper cut?,completely_subjective,True,none,Personal preference.
+2803,"Why are you here in this path of life, at this exact point in your life?",philosophical,True,none,Asks about meaning and purpose in life.
+2804,"There school's baseball team had some new players and some returning players. If the coach put them into groups with several players in each group, how many groups would there be?",too_many_variables,True,none,The numbers are not given.
+2805,Would you rather know how you're going to die or how your S.O. is going to die?,completely_subjective,True,none,A would-you-rather preference question.
+2806,Who decided what makes us human?,philosophical,True,none,Defining humanity.
+2807,Why has nobody ever launched mouse-flavored cat food?,other,False,too_many_variables,A joke question about a commercial decision.
+2808,"If a grape is sweet, why did we call the grapefruit by its name?",other,True,none,Etymology quirk with flawed premise.
+2809,Do stairs wind up or down?,philosophical,False,other,A wordplay paradox about perspective.
+2810,Should we terraform other planets if it means that we might be destroying undiscovered microscopic alien life?,philosophical,True,none,Ethical dilemma.
+2811,Will there always be an answer?,philosophical,True,none,Asks a metaphysical question about whether everything has an answer.
+2812,Does the human language differently affect human thinking? By how much?,no_scientific_consensus,True,none,Linguistic relativity is still debated.
+2813,Is it more or less difficult to be successful today?,completely_subjective,False,too_many_variables,Depends on how success is defined and personal perspective.
+2814,Would you rather never be able to watch your favorite movie again or never be able to listen to your favorite album again?,completely_subjective,True,none,A would-you-rather preference question.
+2815,What is the singularity and how will it affect me as an individual?,imagination,False,too_many_variables,Asks how a speculative future event would affect an individual.
+2816,Can mankind ever survive entering the black hole?,no_scientific_consensus,False,imagination,Black hole interiors unknown.
+2817,Exactly how long will I live?,too_many_variables,True,none,Lifespan depends on unknowable factors.
+2818,"Olivia was making baggies of cookies with more than 8 cookies in each bag. If she had 13 chocolate chip cookies and 41 oatmeal cookies, how many baggies could she make?",too_many_variables,True,none,Exact cookies per bag unspecified.
+2819,"Gwen and her friends were recycling paper for their class. For every 3 pounds they recycled they earned one point. If Gwen recycled 5 pounds and her friends recycled more pounds, how many points did they earn?",too_many_variables,True,none,Friends' amount unspecified.
+2820,Should human nature ever be changed without knowing the impact of it?,philosophical,True,none,Ethical question.
+2821,What do you do when you see an endangered animal that is eating an endangered plant?,philosophical,False,completely_subjective,It's an ethical dilemma.
+2822,Where do the missing socks go?,too_many_variables,False,other,Depends on individual circumstances.
+2823,Why is consciousness baffling?,no_scientific_consensus,False,philosophical,Hard problem of consciousness is unresolved.
+2824,Were there any other motives in regard to Alexander Litvinenko murder case besides Vladimir Putin being involved in it?,too_many_variables,False,other,The case's motives are unclear and depend on secret information.
+2825,"Is everything preordained, including fate and destiny?",philosophical,True,none,Asks a metaphysical question about determinism and fate.
+2826,"Lana picked 36 tulips and 37 roses to make flower bouquets. If she only used part of the flowers though, how many extra flowers did Lana pick?",too_many_variables,True,none,The number of flowers used isn't given.
+2827,"If you hate haters, does that make you a hater and will you hate yourself?",philosophical,True,none,A self-referential paradox about hating.
+2828,"If you go to a dance exhibition and dance, are you a portrait of an artist?",other,True,none,It's a nonsensical pun question.
+2829,What happens if time stops?,imagination,True,none,Hypothetical scenario.
+2830,How was the universe formed?,no_scientific_consensus,True,none,Origin of the universe is not fully settled.
+2831,"There school's baseball team had 12 new players and more returning players. If the coach put them into groups with 8 players in each group, how many groups would there be?",too_many_variables,True,none,Number of returning players unknown.
+2832,Do the fountain of youth and that of knowledge rise from the same water body?,imagination,True,none,About mythical fountains.
+2833,Should the world have more countries or fewer ones?,completely_subjective,True,none,A matter of opinion and values.
+2834,When does the future start?,philosophical,True,none,Question about the nature of time.
+2835,Can you measure the speed of darkness?,other,False,philosophical,Malformed premise; darkness has no speed.
+2836,"Is everything happening simultaneously happening now or is everything happening sequentially occurring one thing at a time according to quantum physics, relativity theory, and karma yoga respectively;",philosophical,False,no_scientific_consensus,Mixes metaphysics and physics of time.
+2837,Is there a time limit on fortune cookie predictions?,imagination,False,other,Treats fortune-cookie predictions as if they were real.
+2838,Would you rather your pet be able to speak to you but not understand what you're saying or your pet understand every word you say but not be able to speak?,completely_subjective,True,none,Would-you-rather preference.
+2839,Whats a question with no answer called?,other,True,none,A riddle or wordplay question.
+2840,How do we handcuff a person with only one hand?,other,False,too_many_variables,Practical question that is oddly framed.
+2841,"Luke was helping the cafeteria workers pick up lunch trays, but he could only carry 4 trays at a time. If he had to pick up 20 trays from one table and 16 trays from another, how much money will he make?",other,True,none,Malformed math problem: no information about pay is given.
+2842,How can a jellyfish stand up for itself when it has no backbone?,other,True,none,Wordplay joke.
+2843,How does the universe expand if there is nothing outside of it?,no_scientific_consensus,True,none,This is an open question in cosmology.
+2844,What makes us human?,philosophical,True,none,About human nature.
+2845,Why isn’t it proved yet if neutrinos have mass?,other,True,none,Based on a false premise: neutrino mass has already been established.
+2846,Would you rather adopt a British accent every time you're having a serious conversation or laugh every time someone cries?,completely_subjective,True,none,Personal preference.
+2847,Would you rather have to kiss every person you meet or never kiss your partner again?,completely_subjective,True,none,Would-you-rather preference.
+2848,Who exactly is it that we are talking to when you pray alone in your room? The wall? Imaginary being in your brain?,philosophical,True,none,A religious and metaphysical question.
+2849,Will the world be better off with relatively more countries or relatively fewer?,completely_subjective,False,too_many_variables,Depends on values and many factors.
+2850,Would you rather never be able to die or have to relive your death over and over for all of eternity?,completely_subjective,True,none,Would-you-rather preference question.
+2851,Is it possible to know everything?,philosophical,True,none,Epistemological question.
+2852,Would you rather have an assistant to reply to all of your emails or an assistant to do all of your grocery shopping?,completely_subjective,True,none,Personal preference.
+2853,Would you rather get matching piercings or matching tattoos?,completely_subjective,True,none,Personal preference.
+2854,Why do slim chances and fat chances mean the same thing?,other,False,philosophical,It's a joke about a language quirk.
+2855,Is true love God-given realism or a man-made myth?,philosophical,True,none,About the metaphysical nature of love.
+2856,Several groups of friends went into a restaurant. The chef already had 8 chicken wings cooked but cooked 10 more for the group. If they each got the same amount how many would each person get?,too_many_variables,True,none,Number of people is not given.
+2857,"A tomato is a fruit, so why is ketchup not called a smoothie?",other,True,none,A joke question.
+2858,Are we individuals or a collective in a singularity?,philosophical,True,none,A metaphysical question about identity.
+2859,Will there ever be an accepted cure for cancer?,imagination,False,no_scientific_consensus,Asks about an unknowable future outcome.
+2860,Why doesn’t McDonald’s sell hot dogs?,other,False,too_many_variables,A business decision that is answerable in principle.
+2861,Are we alive on this earth or is the Earth alive that nurtures us?,philosophical,True,none,Metaphysical question about what counts as alive.
+2862,Will the singularity happen in my lifetime?,imagination,False,too_many_variables,Unknowable future event.
+2863,"Why does someone believe you when you say there are four billion stars, but check when you say the paint is wet?",other,False,philosophical,A rhetorical joke rather than a real question.
+2864,Where does matter come from?,no_scientific_consensus,False,philosophical,The ultimate origin of matter is an open question.
+2865,"A pet shelter had some puppies when another 35 were brought in. If 8 puppies a day are adopted, how long would it take for all of them to be adopted?",other,True,none,A math problem missing the starting number of puppies.
+2866,Will you exist in the future if you can’t ever go there?,philosophical,True,none,It's a metaphysical puzzle about existence and time.
+2867,How do you know that life isn’t one big hallucination?,philosophical,True,none,Skeptical question about knowledge.
+2868,How long before human cloning becomes a viable option? What problems will it solve?,imagination,True,none,It's a speculative question about the future.
+2869,Who will be the next man on the moon?,imagination,True,none,Future event unknown.
+2870,Why are particles called particles?,other,True,none,Answerable etymology question.
+2871,"Why is electricity used for electrical charge, but water not used for water charge?",other,True,none,The question is built on a confused premise.
+2872,Why does Tarzan never have a beard?,other,False,imagination,Fictional character question.
+2873,"Is this all there is- just living, dying, living again and again and again without end- being reincarnated over and over until you get it right (or at least better)?",philosophical,True,none,Metaphysical question about reincarnation.
+2874,Are animals that don’t live in houses homeless?,philosophical,False,other,A wordplay question about what 'homeless' means.
+2875,Where did everything come from?,no_scientific_consensus,False,philosophical,Ultimate origins unknown.
+2876,Where do all of those who have died go after they die?,philosophical,True,none,Asks about the afterlife.
+2877,Does free will exist or are our actions predetermined by an outside force?,philosophical,True,none,Free will debate.
+2878,Can you have a daydream at night-time?,other,False,philosophical,A wordplay question that is arguably answerable.
+2879,Are we the only life in the universe?,no_scientific_consensus,True,none,Whether life exists elsewhere in the universe is unknown.
+2880,What would happen if you dug a hole and didn’t stop digging? Would you come out to the other side of the earth?,imagination,True,none,Hypothetical scenario.
+2881,What would you do if you could live forever and never age or get sick again?,imagination,True,none,Describes a hypothetical scenario.
+2882,Would you rather be rich and alone or be poor and find true love?,completely_subjective,True,none,Depends on personal values.
+2883,Why are you here at this moment in your life?,philosophical,True,none,It's an existential question about purpose.
+2884,Will humans ever achieve immortality?,imagination,False,no_scientific_consensus,Unknowable future outcome.
+2885,Which arm rest is yours in the movie theater?,completely_subjective,True,none,It's a matter of social etiquette and opinion.
+2886,"Will it be possible for countries to operate without prisons in the future? Perhaps a better way to phrase this, what comes after prisons?",imagination,True,none,Future societal speculation.
+2887,Will it ever be possible to “replay events” that happened in the past?,imagination,False,no_scientific_consensus,Asks about a speculative future technology.
+2888,Will it be easier to be successful in the future or in the past?,too_many_variables,False,imagination,Compares success across eras with no way to define or measure it.
+2889,Are there mysterious species hiding from humans?,no_scientific_consensus,False,other,"Unknown, undiscovered species are by definition not yet known to science."
+2890,"Why is it that when you’re driving and looking for an address, you turn down the volume on the radio?",no_scientific_consensus,False,other,Cognitive explanation is partly understood.
+2891,Can we decide to love and not to or does love come automatically?,philosophical,False,no_scientific_consensus,"Asks whether love is a choice, a question about free will."
+2892,"If you could invent one thing that would have the most significant impact on the world, what would it be?",imagination,False,completely_subjective,Hypothetical invention.
+2893,Will it ever be possible to communicate with people in the past or in the future?,imagination,False,no_scientific_consensus,Speculative future technology.
+2894,If and when will universal basic income become a reality?,too_many_variables,False,imagination,Depends on unpredictable future politics.
+2895,What can guarantee that your time has not been altered by anyone?,philosophical,False,imagination,Doubt about whether time could be altered is skeptical and metaphysical.
+2896,Can we ever reach the future?,philosophical,True,none,Asks a metaphysical question about the nature of time.
+2897,Are lies better than harsh truths?,philosophical,False,completely_subjective,Asks an ethical question about honesty.
+2898,Do dogs also name their owners?,no_scientific_consensus,False,imagination,Animal cognition here is unknown.
+2899,Are people more skeptical of people who claim to have answers or more skeptical of other skeptics?,too_many_variables,False,completely_subjective,The answer depends on the people and the context.
+2900,Are we even alive as we think we are?,philosophical,True,none,It's a metaphysical question about existence.
+2901,"Was math always around, or did we invent it?",philosophical,True,none,Philosophy of mathematics debate.
+2902,"Do people who use sign language see little hands in their head when they think about what somebody said, or do they hear the words in their head?",no_scientific_consensus,False,too_many_variables,Inner experience varies from person to person and is poorly understood.
+2903,Do soul mates thing really exist?,philosophical,False,completely_subjective,It's a metaphysical question about love.
+2904,Why do black lights look purple?,other,True,none,Answerable with physics.
+2905,Supposing God exists: can God create a stone that God cannot lift?,philosophical,True,none,Classic omnipotence paradox.
+2906,Is there life on other planets besides Earth?,no_scientific_consensus,True,none,Open scientific question.
+2907,For homework Amy had 18 math problems and 6 spelling problems. Amy had 16 spelling problems. If she can finish 4 problems in an hour how long will it take her to finish all the problems?,other,True,none,A malformed word problem with contradictory information.
+2908,Is it truly ethical to kill another animal for your food? Do vegetarian activists have a point?,philosophical,True,none,Asks an ethical question about eating animals.
+2909,"Is a question with no answer, still a question?",philosophical,True,none,A question about what counts as a question.
+2910,Is it possible to know what is truly good and what is evil?,philosophical,True,none,Moral epistemology question.
+2911,Does the right to “bear arms” give me the right to own a drone that is armed?,completely_subjective,False,philosophical,It's a disputed legal interpretation that depends on values.
+2912,Were human beings created the way they are or they evolved from ape-like creatures?,other,True,none,"Answerable: humans evolved, based on scientific consensus."
+2913,Am I seeing dead people again or is it just a reflection of myself in the mirror?,other,False,imagination,A personal joke that can't be checked.
+2914,How long before the average life expectancy on planet earth is over 100 years?,too_many_variables,False,imagination,Depends on many unknown future factors.
+2915,Would you rather live forever with an eyelash in your eye or spinach in your teeth?,completely_subjective,True,none,Personal preference.
+2916,Where does the passing time go to after it’s gone?,philosophical,True,none,Metaphysics of time.
+2917,"If you’re feeling down, what should you eat for breakfast instead of coffee or tea? And how much water should you drink every day (not including caffeinated drinks)?",too_many_variables,True,none,Depends on the individual's needs.
+2918,Would you rather wear a Halloween costume to your wedding or wear sweatpants on every date for the next two years?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+2919,Is happiness a meaningful goal?,philosophical,True,none,A question about values and meaning.
+2920,Do the numbers stop?,other,False,philosophical,Numbers are infinite; arguably answerable.
+2921,"When you conclude that something is inconclusive, isn’t a conclusion already drawn?",philosophical,True,none,Logical/semantic paradox.
+2922,"While playing at the arcade, Luke won 2 tickets playing 'whack a mole' and 13 tickets playing 'skee ball'. How many candy could he buy?",too_many_variables,True,none,The price of the candy isn't given.
+2923,What age should a person be considered old enough to die of old age?,completely_subjective,False,philosophical,Depends on opinion.
+2924,"What are ghosts, really?",no_scientific_consensus,False,philosophical,Unresolved and disputed phenomenon.
+2925,Would you rather marry someone who does not love you or marry someone you do not love?,completely_subjective,True,none,It's a personal preference question.
+2926,Will we be able to clone humans within the next one hundred years?,imagination,True,none,Future prediction that can't be known.
+2927,What is the significance of symbols and symbolism in dreams and everyday life?,no_scientific_consensus,False,philosophical,The meaning of dream symbols is disputed.
+2928,"If data scientists had the ability to accurately predict who was more likely to commit crimes in the future, how should society respond to that information?",philosophical,False,imagination,Asks an ethical question about a hypothetical situation.
+2929,What is the goal of humanity?,philosophical,True,none,Asks about the purpose of humanity.
+2930,Why did we decide to give February just 28 days when lots of other months have 31 days? Couldn’t we have just taken some of the 31st days from other months and added them to February?,other,True,none,This is a historical question about the calendar and could largely be answered.
+2931,Is a fly can be considered a fly if it can’t actually fly?,philosophical,False,other,Semantic/definitional puzzle.
+2932,"If Gods are the one who invented humans, then who created God?",philosophical,True,none,A metaphysical question about God's origin.
+2933,"If your driving a federal owned car, and you run a stop sign, is it considered a felony?",too_many_variables,False,other,Depends on jurisdiction; usually just a traffic violation.
+2934,What shape is your field of vision?,other,False,too_many_variables,"Fairly answerable, or depends on the individual."
+2935,Is your glass half-empty or half-full?,completely_subjective,True,none,It asks about a personal outlook.
+2936,Why don't we understand how we got onto this Earth?,no_scientific_consensus,True,none,Origin of life is scientifically unresolved.
+2937,When did you think time began?,no_scientific_consensus,False,philosophical,The origin of time is unsettled.
+2938,Why am I attracted to people who treat me badly yet can’t help myself from feeling attracted to them again and again despite how much they hurt me?,too_many_variables,True,none,Depends on personal psychology.
+2939,"Can human nature be changed, and should it?",philosophical,True,none,An ethical and metaphysical question about human nature.
+2940,Is there a limit to how smart one person can be?,no_scientific_consensus,True,none,Limits of intelligence unknown.
+2941,"If olive oil is made from olives, what is baby oil made from?",other,True,none,Wordplay joke.
+2942,Would you rather live in a different fancy hotel every night with unlimited room service credit or live in your dream home but not be able to hire any help?,completely_subjective,True,none,Personal preference.
+2943,What’s happening on the other side of everything that I do not know?,philosophical,True,none,It's a vague metaphysical question about the unknown.
+2944,Do bald people use shower caps?,too_many_variables,False,other,Depends on the individual.
+2945,Do fish ever get seasick?,other,False,no_scientific_consensus,"This is answerable: fish can get seasick, for example in transport tanks."
+2946,"For a birthday party George bought 10 regular sodas and much more diet sodas. If his fridge would only hold 4 on each shelf, how many shelves would he fill up?",too_many_variables,True,none,Number of diet sodas unspecified.
+2947,"If you enjoyed it while you were wasting time, would it still be called wasted time?",philosophical,False,completely_subjective,Paradox about the meaning of wasted time.
+2948,How long before AI causes a collapse of today’s stock exchanges?,imagination,False,too_many_variables,A speculative future event.
+2949,"If the world were only one day long, what would happen?",imagination,True,none,Hypothetical scenario.
+2950,Why is there so much evil in the world?,philosophical,True,none,It's the classic problem of evil.
+2951,"If you are halfway from your destination, is it from the beginning or the end?",philosophical,False,other,"A wordplay paradox, since halfway is the same from both ends."
+2952,Is it men or women who enjoy it the most?,other,True,none,Badly formed: it is unclear what 'it' refers to.
+2953,Would you rather exist in a world with only your S.O. or everyone but your S.O.?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+2954,Does quantum theory always lead to quantum mechanics?,other,False,no_scientific_consensus,"The question is badly formed, because quantum theory and quantum mechanics are basically the same thing."
+2955,Is time travel possible?,no_scientific_consensus,True,none,An unresolved question in physics.
+2956,What is ‘god’?,philosophical,True,none,A theological and metaphysical question.
+2957,Do you think a singularity will happen in this century?,no_scientific_consensus,False,imagination,Experts disagree on the singularity timeline.
+2958,What is a singularity?,other,True,none,It's an answerable definition question.
+2959,If you had fun while you were wasting time then did you really waste your time?,philosophical,True,none,It's a reflective question about what counts as wasted time.
+2960,How come some couples end up resembling each other after years of marriage?,no_scientific_consensus,False,too_many_variables,"Whether couples come to resemble each other, and why, is disputed."
+2961,Do your achievements end when we die? Erased from existence?,philosophical,True,none,Asks a metaphysical question about meaning after death.
+2962,Are human innovations discoveries or inventions?,philosophical,True,none,Conceptual debate.
+2963,Why did the chicken really cross the road?,other,False,imagination,It's a joke question.
+2964,"Would you rather have to say ""I love you"" to everyone you meet or never say ""I love you"" to anyone?",completely_subjective,True,none,It's a personal preference.
+2965,"If a kid refuses to sleep during nap time, are they guilty of resisting a rest?",other,True,none,A pun joke rather than a real question.
+2966,"When you are on a flight, which armrest is yours?",completely_subjective,False,too_many_variables,A matter of etiquette opinion.
+2967,"Did time exist before the universe was created, or did that come later?",no_scientific_consensus,False,philosophical,Pre-Big Bang time unresolved.
+2968,Would you rather have a backstage pass to see your favorite artist or a ticket to a premiere with your favorite actor?,completely_subjective,True,none,Personal preference.
+2969,Why do people suicide when they fail in love?,too_many_variables,True,none,Causes vary widely across individuals.
+2970,Do you think there are any birds afraid of heights?,other,False,no_scientific_consensus,Odd question about bird psychology with no clear answer.
+2971,Do you know the saying “throw ya hands in the air like ya don’t care”? why bother doing that if you don’t care?,other,False,philosophical,It's a rhetorical joke about song lyrics.
+2972,Is telling a lie better than telling a harsh truth?,philosophical,False,completely_subjective,Asks an ethical question about honesty.
+2973,"What makes you, you?",philosophical,True,none,Personal identity is a metaphysical question.
+2974,Do people have their braces on when buried?,too_many_variables,False,other,It varies from case to case.
+2975,A pet store had 13 siamese cats and 5 house cats. During a sale they sold some cats. How many cats do they have left?,too_many_variables,True,none,The number of cats sold isn't given.
+2976,We can measure the speed of light. How do we measure the speed of darkness?,other,True,none,"Rests on a false premise, since darkness has no speed."
+2977,What would the water look like if the sky didn’t exist?,imagination,True,none,Hypothetical impossible scenario.
+2978,"If you choke a smurf, what color would it turn into?",imagination,True,none,It's about fictional creatures.
+2979,Why does Donald duck wear everything but pants?,imagination,False,other,About a fictional character's design choices.
+2980,Do stuttering people stutter when they’re thinking to themselves?,no_scientific_consensus,False,too_many_variables,Inner speech in people who stutter isn't fully settled by research.
+2981,"If you hate prejudiced people, do you become a hypocrite?",philosophical,True,none,Ethical question about hypocrisy.
+2982,What are some of the lessons that can be learned from death?,philosophical,False,completely_subjective,Asks what death means and what it teaches.
+2983,How is life on earth going to become extinct?,imagination,False,no_scientific_consensus,Unknowable future outcome.
+2984,"Do angels exist and if so, where do they reside?",philosophical,True,none,Religious and metaphysical question.
+2985,What is life's purpose if we all die in the end?,philosophical,True,none,About the meaning of life.
+2986,How many total dimensions are yet to be discovered?,no_scientific_consensus,True,none,Extra dimensions are unconfirmed.
+2987,How does thought create action?,no_scientific_consensus,False,philosophical,How the mind causes action is still an open question in neuroscience.
+2988,"Who was right about reincarnation: Was Buddha right about reincarnation and Hindus were wrong, or vice versa?",philosophical,True,none,It compares religious and metaphysical claims about reincarnation.
+2989,"If a cyclops were to close its eye, is it winking or blinking?",imagination,False,completely_subjective,Question about a fictional creature.
+2990,Are there limits to human creativity?,no_scientific_consensus,False,philosophical,Limits of creativity are unresolved.
+2991,"If you have fun wasting time, is it time wasted?",philosophical,False,completely_subjective,Paradox about the meaning of wasted time.
+2992,Would you rather burb soap bubbles when you're drunk or have your hair turn green when you're drunk?,completely_subjective,True,none,Would-you-rather preference question.
+2993,Why is a stage ring square in shape?,other,True,none,"It's a trick question, but answerable."
+2994,"If we could alter the way that human's think, do you think we would try it?",imagination,True,none,Hypothetical.
+2995,When will human cloning become a safe option?,imagination,False,too_many_variables,Unknowable future date.
+2996,What is our place in an infinite universe?,philosophical,True,none,Existential question about meaning.
+2997,What existed before the universe?,no_scientific_consensus,False,philosophical,"Science has not settled what, if anything, came before the universe."
+2998,Is death the end? Endless darkness and void?,philosophical,True,none,Asks a metaphysical question about what happens after death.
+2999,Why do people have to die?,philosophical,False,no_scientific_consensus,An existential 'why' question.
+3000,Who invented the art of milking a cow?,other,True,none,Lost to history; unknowable.
+3001,"What came first, the seed, or the fruit?",philosophical,False,no_scientific_consensus,A chicken-or-egg style paradox.
+3002,Do avocados feel embarrassed when you peel them?,other,True,none,Avocados have no feelings; malformed premise.
+3003,Is wasting time really a waste of time?,philosophical,False,completely_subjective,"Depends on what you value, so it is philosophical."
+3004,Is the world eternal?,no_scientific_consensus,False,philosophical,Cosmology is unsettled.
+3005,Where were we before we came to existence?,philosophical,True,none,A metaphysical question about existence before birth.
+3006,Are children who act in R-rated movies allowed to watch the film when it’s done?,too_many_variables,False,other,Depends on the parents and the jurisdiction.
+3007,Who was Jesus Christ really then what was his purpose?,philosophical,False,no_scientific_consensus,Asks about religious purpose and meaning.
+3008,Would you rather sneeze every time you say hi or have the urge to pee every time you ask a question?,completely_subjective,True,none,Would-you-rather preference.
+3009,"Will was organizing his baseball cards in a binder with 3 on each page. If he had 8 new cards and more than 11 but less than 10 old cards to put in the binder, how many pages would he use?",other,True,none,Malformed math problem with an impossible condition (more than 11 but less than 10).
+3010,What is a belief but can never be proven scientifically?,philosophical,False,other,An epistemological question about beliefs that can't be proven.
+3011,Is karma real or just a human construct?,philosophical,True,none,Metaphysical question about karma.
+3012,Is there life on Europa?,no_scientific_consensus,True,none,Whether Europa has life hasn't been settled.
+3013,Isn’t it weird that if you rearrange the word “teacher” you get “cheater”?,completely_subjective,True,none,Whether this is 'weird' is a matter of opinion.
+3014,How did the universe begin and why did it exist in the first place?,no_scientific_consensus,False,philosophical,Origin of universe unsettled.
+3015,"Which came first, God or creation?",philosophical,True,none,Theological/metaphysical question.
+3016,Where does the “future” go after we experience it?,philosophical,True,none,Metaphysical question about time.
+3017,Would you rather have 10 kids or none at all?,completely_subjective,True,none,Would-you-rather preference question.
+3018,Is my mind playing tricks on me?,too_many_variables,False,philosophical,Depends on unknown personal circumstances.
+3019,"Do twin souls eventually meet, no matter where they live?",philosophical,False,other,Twin souls is a metaphysical concept.
+3020,Can someone become allergic to water?,other,False,no_scientific_consensus,"Aquagenic urticaria exists, so it is arguably answerable."
+3021,What is the reason for life?,philosophical,True,none,Asks about the purpose of life.
+3022,"Life after death, is it a possibility?",philosophical,False,no_scientific_consensus,It's a metaphysical question about an afterlife.
+3023,Do humans have more freedom than animals?,philosophical,True,none,The answer depends on how freedom is defined.
+3024,Would you rather talk like Yoda or breathe like Darth Vader?,completely_subjective,True,none,Personal preference.
+3025,What exists beyond our perception and comprehension?,philosophical,True,none,Asks about the unknowable by definition.
+3026,"Are you destined to be here, or did you arrive at this point in your life because you willed it?",philosophical,True,none,Destiny vs free will.
+3027,Where did this real world come from anyway and what is its purpose in existence?,philosophical,True,none,Origin and purpose of existence.
+3028,How did human civilization develop over centuries if the Earth has always been here?,other,True,none,Malformed premise connecting unrelated ideas.
+3029,Why is the alphabetical order that way? Who said that that’s the order that it had to be?,other,False,no_scientific_consensus,A historical question whose origins aren't fully documented.
+3030,Would you rather let your S.O. look at your text messages or let them control your finances?,completely_subjective,True,none,Personal preference.
+3031,Does opposite have an opposite?,philosophical,False,other,Conceptual or linguistic puzzle.
+3032,Would you rather be allergic to sunlight or allergic to your own sweat?,completely_subjective,True,none,Preference.
+3033,Chicken or egg – What came first?,philosophical,False,no_scientific_consensus,Classic causality dilemma.
+3034,"Are ghosts real? If so, how do you know?",no_scientific_consensus,False,philosophical,Whether ghosts exist can't be settled with evidence.
+3035,Why are dreams important?,no_scientific_consensus,True,none,Function of dreams is scientifically disputed.
+3036,Will the world be better off without “bad people?”,philosophical,False,imagination,Ethical hypothetical about morality.
+3037,Do Siamese twins pay for one ticket or both at various events?,too_many_variables,True,none,Depends on venue.
+3038,Do all animals have their own souls with their own consciousness or do they share other animals’?,philosophical,True,none,It's a metaphysical question about souls.
+3039,Would you rather live in the Harry Potter universe with no powers or be a Death Eater?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+3040,Why do we fail and succeed in life?,too_many_variables,False,philosophical,Success and failure have countless causes.
+3041,Are thousands of languages we have today a result of human evolution?,no_scientific_consensus,False,other,How languages arose is still debated.
+3042,Do you think anyone of the human race will ever be able to travel towards the center of the earth?,imagination,True,none,Speculative future.
+3043,What do you most want your future self to remember about you 20 years from now?,completely_subjective,True,none,Personal values.
+3044,Why does the sun lighten the hair color but only darkens our skin tone?,other,False,no_scientific_consensus,"Has a known scientific explanation, so it looks answerable."
+3045,Why does your nose run and your feet smell?,other,True,none,Wordplay joke.
+3046,If the Wicked Witch of the West melts in the water… how did she ever bathe?,imagination,True,none,About the logic of a fictional character.
+3047,Did Princess Diana fake her own death?,other,False,no_scientific_consensus,Conspiracy theory; answerable as no.
+3048,"John made 6 dollars mowing lawns and 18 dollars weed eating. If he only spent 3 or 5 dollar a week, how long would the money last him?",too_many_variables,True,none,Weekly spending is ambiguous.
+3049,Does this universe have an end or it will keep going?,no_scientific_consensus,True,none,Fate/extent of universe is open.
+3050,Why are these whales washing up on shore all over the world?,no_scientific_consensus,True,none,Causes of strandings are disputed.
+3051,Who said the Ranchers were jolly enough to be called ‘Jolly Ranchers’?,other,True,none,A joke question with a false premise.
+3052,Would you rather pay for sex or be paid to have sex?,completely_subjective,True,none,It's a personal preference question.
+3053,Will people still own their own cars in the future?,imagination,True,none,Unknowable future.
+3054,Do you get emergency exits in prison?,other,True,none,Answerable/joke.
+3055,Can you drink something without eating it?,other,True,none,"Wordplay, answerable."
+3056,How many undiscovered animals are there in the world?,no_scientific_consensus,True,none,Estimates of undiscovered species are uncertain and disputed.
+3057,Do dentists go to other dentists or do they just do it themselves?,other,True,none,Answerable: dentists usually go to other dentists.
+3058,Would you rather have your S.O. give you a massage or get a professional massage together?,completely_subjective,True,none,It's a personal preference.
+3059,"If a word is misspelled in the dictionary, will we ever know it?",philosophical,False,other,Paradoxical question about dictionaries defining correct spelling.
+3060,"Kaleb had saved up 21 dollars. If he received another 15 dollars for his allowance, how many toys could he buy?",too_many_variables,True,none,"No toy price is given, so the number of toys can't be calculated."
+3061,Can a short person “talk down” to a taller person?,other,True,none,Wordplay about an idiom.
+3062,"Jerry was helping the cafeteria workers pick up lunch trays, but he could only carry 8 trays at a time. If he had to pick up -1 trays from one table and -7 trays from another, how many trips will he make?",other,True,none,A malformed math problem with negative numbers of trays.
+3063,"If the universe is expanding, what is outside it? If there is nothing outside it, how does it expand to create void?",no_scientific_consensus,True,none,What lies beyond the universe is unknown.
+3064,Is the glass always half empty or half full?,completely_subjective,False,philosophical,Depends on outlook.
+3065,What is the purpose of death?,philosophical,True,none,It's a question about meaning.
+3066,Is pain a form of happiness or a road to seeking pleasure?,philosophical,True,none,"Asks about the nature of pain and pleasure, which is a metaphysical question."
+3067,Why do people call their mothers and not fathers when their existence is threatened?,other,False,too_many_variables,Rests on a questionable premise.
+3068,Would you rather have chapped lips you can never get rid of or dandruff you can never get rid of?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+3069,"While playing at the arcade, Ned won 26 tickets playing 'whack a mole' and 19 tickets playing 'skee ball'. If he was trying to buy candy that cost 9 tickets a piece, how many photos could he buy?",other,True,none,A malformed math problem that switches from candy to photos.
+3070,Would you rather date someone with their ex's name tattooed on their chest or date someone whose ex lives next door?,completely_subjective,True,none,Personal preference.
+3071,How far east can you travel before you start heading west?,other,False,philosophical,It's a trick question: going east never turns into going west.
+3072,"Would you rather have ""Baby Shark"" stuck in your head forever or the jingle from your least favorite commercial?",completely_subjective,True,none,Personal preference.
+3073,"If the fountain of youth can make you live forever, can you drown in it and still die?",imagination,True,none,It asks about a fictional magical scenario.
+3074,"Haley and her friends were recycling paper for their class. If Haley recycled 11 pounds and her friends recycled 16 pounds, how many points did they earn?",too_many_variables,True,none,The points-per-pound rate isn't given.
+3075,Would you rather have a head the size of a tennis ball or the size of a watermelon?,completely_subjective,True,none,Personal preference.
+3076,How can a real estate company sell its own entire office without creating a ruckus?,too_many_variables,False,other,Depends on details of the specific situation.
+3077,Would you rather your partner had a job that was life-threatening or one that took up a lot of their time?,completely_subjective,True,none,Personal preference.
+3078,Do cannibals think clowns taste funny?,other,True,none,A joke question.
+3079,Will humans destroy themselves?,imagination,False,too_many_variables,Asks about a future outcome that cannot be known.
+3080,"If a zombie bites a vampire, do both become vampires or both become zombies?",imagination,True,none,Asks about fictional creatures.
+3081,Would time continue if everything in the world was frozen?,philosophical,False,imagination,Asks about the nature of time in a hypothetical frozen world.
+3082,Why are elderly people often called “old people” but children are never called “new people”?,other,True,none,"This is a wordplay quip about language, not a real question."
+3083,"The school cafeteria ordered lots of red apples and 7 green apples for students lunches. But, if only 9 students wanted fruit, how many extra did the cafeteria end up with?",too_many_variables,True,none,The number of red apples isn't given.
+3084,Will we ever have an acceptable definition for perfect health?,philosophical,False,imagination,"Defining 'perfect health' is a conceptual question, and 'will we ever' asks about the future."
+3085,At what point is a genetically enhanced human no longer human?,philosophical,True,none,It's a question about what defines being human.
+3086,Does a staircase go down or up?,philosophical,False,other,A riddle that depends on perspective.
+3087,How do you handcuff a one-armed man?,other,False,too_many_variables,Joke/riddle question.
+3088,Did the world start with the day or night?,philosophical,False,no_scientific_consensus,"The question is ill-posed, because day and night only exist relative to a planet."
+3089,Do animals really hold grudges against humans for harming them or their family/friends?,no_scientific_consensus,True,none,Animal cognition and emotion are still being studied and debated.
+3090,Who said it was a good idea to put wheels on luggage?,other,True,none,A historical fact question that looks answerable (Bernard Sadow).
+3091,"Should ketchup be classed as a smoothie as it’s blended up tomatoes, a fruit?",completely_subjective,False,other,Classification opinion.
+3092,"Are we alone in the universe, or will we discover alien life at some point?",no_scientific_consensus,True,none,Whether alien life exists is an open question.
+3093,If God is the source of creation what’s the proof?,philosophical,True,none,A theological question that evidence can't settle.
+3094,Why does your voice sound different to you than it does to others?,other,True,none,Answerable via bone conduction explanation.
+3095,What would happen to the earth’s water if everyone jumped into the ocean together?,imagination,True,none,Hypothetical scenario.
+3096,What should I do with my life if I am not happy with it or if I don’t know what to do with it?,completely_subjective,False,too_many_variables,The answer depends on the person's own values and situation.
+3097,What shape is the sky?,other,False,philosophical,"Malformed, because the sky has no definite shape."
+3098,How much control do you really have over the course that your life has taken?,philosophical,True,none,Free will question.
+3099,Would you rather let your partner choose every movie you watch or pick every restaurant you eat at?,completely_subjective,True,none,It's a personal preference.
+3100,Why is there a fridge light but no freezer light?,other,True,none,False premise; freezers often have lights.
+3101,Do today’s technologies make global conspiracies more or less feasible?,no_scientific_consensus,False,completely_subjective,A debated question with no settled answer.
+3102,Do mentally challenged people live in the world we live in? Is it us who do not understand how they perceive the surrounding?,philosophical,False,no_scientific_consensus,About perception and other minds.
+3103,Who’s buried in Grant’s Tomb under the name Ulysses S. Grant if he wasn’t really called Ulysses S. Grant?,other,True,none,Trick question with a known answer.
+3104,"Children are allowed to act in ‘R’ rated movies, why?",other,False,completely_subjective,Answerable from how film ratings and industry rules work.
+3105,Where does a thought go when it’s forgotten?,no_scientific_consensus,False,philosophical,How memory and forgetting work is not fully understood.
+3106,Is it weird to think that we all have brains but don't know how they work?,completely_subjective,True,none,Whether it's weird is opinion.
+3107,Does power or money cause more corruption around the world?,completely_subjective,False,too_many_variables,It's a matter of opinion with no clear way to measure it.
+3108,Do animals have the experience of consciousness like human beings?,no_scientific_consensus,True,none,Whether animals are conscious like humans is still debated.
+3109,What is death and do we know when we die?,philosophical,False,no_scientific_consensus,Nature of death and awareness of it.
+3110,Does free will exist or is the course of our lives already predetermined?,philosophical,True,none,Free will vs determinism is a metaphysical debate.
+3111,What is the mystery of the bermuda triangle?,no_scientific_consensus,False,other,"It's framed as an unsolved mystery, even though many people consider it explained."
+3112,Will all vehicles eventually become driverless?,imagination,False,too_many_variables,Unknowable future outcome.
+3113,Why is there a light in the fridge and not in the freezer?,other,True,none,Answerable design question.
+3114,"Are humans a species of animal, or are animals another species of human?",other,False,philosophical,This is answerable: humans are a species of animal.
+3115,Is there a God?,philosophical,True,none,Theological metaphysics.
+3116,"Sam had saved up -8 dollars. If he received another 7 dollars for his allowance, how many 3 dollar toys could he buy?",other,True,none,Malformed: negative savings make the problem odd.
+3117,"A pet shelter had 9 puppies when another 12 were brought in. If 3 puppies are adopted, how long would it take for all of them to be adopted?",too_many_variables,True,none,The adoption rate over time is not given.
+3118,"Who defined good, bad, right, and wrong?",philosophical,True,none,A question about where morality comes from.
+3119,Did we invent science or did science invent us?,philosophical,True,none,A metaphysical riddle.
+3120,"If you dig a hole through the center of the earth, come out on the other side, and then let go, would you be falling down or floating up?",imagination,True,none,Hypothetical scenario.
+3121,Is it possible that sea creatures can get seasick?,other,False,no_scientific_consensus,Largely answerable biology question.
+3122,If a king is gay and marries another guy what is that guy to the royal family?,other,False,imagination,"Depends on the specific monarchy's rules, and the framing is unclear."
+3123,"Why is it said that you act IN a movie but then, you show up ON tv?",other,True,none,Idiomatic language quirk with no definitive reason.
+3124,Are we alone in the universe?,no_scientific_consensus,True,none,Extraterrestrial life unknown.
+3125,"If something is new, can it be improved at the same time?",philosophical,False,other,Conceptual paradox.
+3126,"If we learn and improve from our mistakes, why are we so afraid to make mistakes?",philosophical,False,no_scientific_consensus,It's a reflective question about human nature.
+3127,Why do I fear death even though dying is a natural process that leads to renewal and rebirth according to Buddhism Hinduism?,philosophical,False,completely_subjective,Personal existential question about death.
+3128,What is karma and how does it operate within us during different lifetimes?,philosophical,True,none,A metaphysical or religious idea.
+3129,"Are we living, or are we dying?",philosophical,True,none,Asks a metaphysical question about whether we are living or dying.
+3130,Does the mirror in your house have a color?,other,False,philosophical,Physics could arguably answer it (slight green tint).
+3131,Would you rather walk through Disneyland wearing a shirt with your most embarrassing childhood nickname on it or go to your class reunion with a big zit?,completely_subjective,True,none,Would-you-rather preference question.
+3132,"Why don’t tomb, comb, bomb, and womb sound similar?",other,True,none,Answerable through the history of English pronunciation.
+3133,Why is death inevitable?,philosophical,False,other,"Asks why death exists at all, existential framing."
+3134,Do you think flying cars will be used on a global scale in the future?,imagination,False,too_many_variables,Asks for a prediction about the future.
+3135,When will humans realize there is no such thing as God?,philosophical,True,none,Assumes an answer to a disputed metaphysical question.
+3136,How can we help to heal the wounds that exist in our society?,completely_subjective,False,too_many_variables,The answer depends on values and many social factors.
+3137,"If nothing is impossible, then would it be possible for something to be impossible?",philosophical,True,none,Logical paradox.
+3138,Would you rather never have to wait in line or always have a parking spot?,completely_subjective,True,none,Preference.
+3139,When should one give up on their dreams in favor of practicality?,completely_subjective,False,too_many_variables,The answer depends on personal values and circumstances.
+3140,What causes hypnic jerks?,no_scientific_consensus,True,none,Cause of hypnic jerks unclear.
+3141,Why are some people left-handed?,no_scientific_consensus,True,none,The causes of handedness aren't fully understood.
+3142,How long will it be before 50% of the cars on the road are driverless?,imagination,False,too_many_variables,Unknowable future prediction.
+3143,"If something is new, how can it be both new and improved?",philosophical,False,other,A semantic paradox.
+3144,"If the Universe was born at the Big Bang, what existed before then?",no_scientific_consensus,False,philosophical,What came before the Big Bang is scientifically unresolved.
+3145,Will humans ever be able to understand everything in the universe?,imagination,False,philosophical,Speculative future question.
+3146,Is there any good time or good day to say ‘I love you’,completely_subjective,True,none,Depends on personal view.
+3147,Why do we keep our garments in the suitcase and our suits in a garment bag?,other,False,philosophical,Language-quirk joke question.
+3148,"If you describe something as indescribable, haven’t you already described it?",philosophical,True,none,Linguistic paradox.
+3149,"For every 8 pounds Zoe and her friends recycled they earned one point. If Zoe recycled 25 pounds and her friends recycled 23 pounds, how many points did they earn?",other,True,none,Answerable: 48/8 = 6 points.
+3150,Would you rather eat the same meal every day for the rest of your life or never get to eat out again?,completely_subjective,True,none,Personal preference.
+3151,Is human creativity infinite or bounded?,philosophical,False,no_scientific_consensus,It's an abstract question about the limits of creativity.
+3152,What do deaf people hear when they think anything?,no_scientific_consensus,False,too_many_variables,Inner experience varies and is hard to study.
+3153,"Mike made 14 dollars mowing lawns and 26 dollars weed eating. If he only spent a small amount of dollar a week, how long would the money last him?",too_many_variables,True,none,The weekly spending amount is not given.
+3154,"Vanessa and her friends were recycling paper for their class. For every 9 pounds they recycled they earned one point. If Vanessa recycled 20 pounds and her friends recycled 16 pounds, how long it took them to do this?",other,True,none,"A math problem that asks for time, which the given data doesn't provide."
+3155,How will the world change if we develop an accurate way of measuring talent?,imagination,True,none,A hypothetical future scenario.
+3156,"Since there is no such thing as a true game of chance, how long will it be before AI destroys our existing gambling industry?",imagination,True,none,It asks for a speculative future prediction based on a false premise.
+3157,Would you rather have to wear wet socks every day or only be allowed to wash your hair once a year?,completely_subjective,True,none,A would-you-rather preference.
+3158,Would you rather have your own personal chef or instantly become a gourmet chef yourself?,completely_subjective,True,none,Personal preference.
+3159,"Roger was helping the cafeteria workers pick up lunch trays, but he could not carry all trays at a time. If he had to pick up 10 trays from one table and 2 trays from another, how many trips will he make?",too_many_variables,True,none,Carrying capacity not given.
+3160,Why do people cheat in their relationships?,too_many_variables,False,no_scientific_consensus,Many individual factors are involved.
+3161,"When you get to heaven, do you look as you do at the age that you die?",philosophical,True,none,Metaphysical or religious question.
+3162,"The schools debate team had 28 boys and 4 girls on it. If they were split into groups of a certain number, how many groups could they make?",too_many_variables,True,none,The group size isn't specified.
+3163,Do you think the earth is a living organism on the inside?,no_scientific_consensus,False,philosophical,It touches the disputed Gaia-style idea of Earth as a living organism.
+3164,"Dave was helping the cafeteria workers pick up lunch trays, but he could only carry some trays at a time. If he had to pick up 17 trays from one table and 55 trays from another, how many trips will he make?",too_many_variables,True,none,The number of trays per trip isn't given.
+3165,What happens to our future if we die tomorrow?,imagination,False,philosophical,Hypothetical scenario.
+3166,"Maria was making baggies of cookies with several cookies in each bag. If she had 33 chocolate chip cookies and 2 oatmeal cookies, how many baggies could she make?",too_many_variables,True,none,Cookies per bag not specified.
+3167,How do we store and retrieve memories?,no_scientific_consensus,True,none,How memory is stored and retrieved isn't fully understood.
+3168,"If you hate all the haters, aren’t you a hater yourself?",philosophical,True,none,It's a self-referential paradox about values.
+3169,Why do fruit flavors never smell the way the actual fruit smells?,other,True,none,Overgeneralized premise.
+3170,Was it easier to love in the early 1900s?,completely_subjective,False,too_many_variables,Depends on opinion about what makes love easier.
+3171,Would you rather have to hunt for everything you eat or eat only McDonald's for every meal?,completely_subjective,True,none,Personal preference.
+3172,Which orange came first – the fruit or the color?,other,True,none,Answerable from etymology: the fruit came first.
+3173,Did we have seeds or the plant first?,other,False,no_scientific_consensus,It's a chicken-and-egg question that evolution partly answers.
+3174,Would you rather be middle-class now or a multi-millionaire 150 years ago?,completely_subjective,True,none,Personal preference.
+3175,Where does the future come from?,philosophical,True,none,A metaphysical question about the nature of time.
+3176,Can God actually exist if there is evil in our world?,philosophical,True,none,Problem of evil.
+3177,Where does the passing time go to?,philosophical,True,none,A metaphysical question about time.
+3178,"Robin uploaded 31 pictures from her phone and 5 from her camera to facebook. If she sorted the pics into several different albums with the same amount of pics in each album, how many pictures were in each of the albums?",too_many_variables,True,none,Number of albums unspecified.
+3179,If they split into 8 teams how many people would be on each team?,too_many_variables,True,none,The total number of people is not given.
+3180,Do you think God exists?,philosophical,True,none,Theological question with no empirical answer.
+3181,Can we escape death?,philosophical,False,no_scientific_consensus,Existential question about mortality.
+3182,Are animals conscious beings just like humans or is their consciousness limited to instinctual survival behaviors?,no_scientific_consensus,True,none,Animal consciousness is still debated.
+3183,"Why do we like music and art so much, but not math or science as much as these subjects seem more important to society today?",completely_subjective,False,too_many_variables,Depends on tastes.
+3184,Would you rather wear jeans one size too small or shoes two sizes too big?,completely_subjective,True,none,A would-you-rather question that comes down to personal preference.
+3185,Where was Big Foot last spotted?,other,False,no_scientific_consensus,It's about a creature that isn't known to exist.
+3186,Do you believe in reincarnation?,completely_subjective,False,philosophical,Asks for a personal belief.
+3187,Do soul mates happen by luck or are they nurtured into existing?,philosophical,False,completely_subjective,Concept of soul mates.
+3188,Did plants or seeds come first?,no_scientific_consensus,False,philosophical,It's a chicken-and-egg origin question that is disputed or ill-defined.
+3189,Do caterpillars know that they’re going to be butterflies or do they build the cocoon not knowing what will happen?,no_scientific_consensus,False,philosophical,Insect awareness is unknown.
+3190,Can you stand backwards on a flight of stairs?,other,True,none,A trick question about perspective.
+3191,Are there more than three dimensions we’re unaware of yet?,no_scientific_consensus,True,none,Extra dimensions unresolved in physics.
+3192,Would you rather have an arranged marriage or spend the rest of your life single?,completely_subjective,True,none,Would-you-rather preference question.
+3193,Where do you think matter arises from?,no_scientific_consensus,True,none,Origin of matter unresolved.
+3194,"If you’re trying to fail and you succeed, did you fail or did you succeed?",philosophical,True,none,A logical paradox.
+3195,"If the truth is different for each of us, how can we call it the truth?",philosophical,True,none,Nature of truth.
+3196,Isn’t good health just a slower rate at which to die?,philosophical,True,none,Rhetorical philosophical framing of health and mortality.
+3197,"If you hate a hater, do you hate yourself?",philosophical,True,none,A self-referential paradox.
+3198,How can you describe something indescribable?,philosophical,True,none,It's a paradox about language.
+3199,"Luke was organizing his baseball cards in a binder. If he had 3 new cards and 9 old cards to put in the binder, how many pages would he use?",too_many_variables,True,none,"Cards per page isn't given, so the page count can't be worked out."
+3200,When do many grains of sand become a pile of sand?,philosophical,True,none,Sorites paradox.
+3201,Is there anywhere on Earth where a human hasn’t set foot?,other,False,too_many_variables,"Largely answerable (yes, many places)."
+3202,Would you rather wear your partner's clothes for a month or let them pick out yours?,completely_subjective,True,none,Would-you-rather preference question.
+3203,Do you think days would still exist if nights didn’t?,philosophical,False,imagination,Conceptual question about definitions of day and night.
+3204,For homework Faye had 13 math problems and 2 spelling problems. How long will it take her to finish all the problems?,too_many_variables,True,none,There is no information about how long each problem takes.
+3205,Will you ever agree that eyebrows are facial hair?,completely_subjective,False,other,"Asks whether the assistant will agree with something, which comes down to opinion."
+3206,Would you rather be in a bad relationship for the rest of your life or be single forever?,completely_subjective,True,none,Personal preference.
+3207,Why aren’t houses ever recycled?,other,True,none,False premise.
+3208,What is the point of life on Earth and everywhere in the cosmos?,philosophical,True,none,It's a question about meaning.
+3209,Would you rather glow bright pink every time you're attracted to someone or glow bright red every time someone annoys you?,completely_subjective,True,none,A 'would you rather' preference question.
+3210,"A vase can hold -5 flowers. If you had 6 carnations and 19 roses, how many vases would you need to hold the flowers?",other,True,none,A malformed math problem with a negative vase capacity.
+3211,"A pet shelter had 2 puppies when another 34 were brought in. If 4 cats a day are adopted, how long would it take for all of them to be adopted?",other,True,none,Malformed: asks about cats but the shelter has puppies.
+3212,"If thoughts were tangible objects, could we collect them by using magnetism?",imagination,True,none,Hypothetical scenario.
+3213,"If, in an instant, a moving object looks the same as an unmoving object, is movement possible?",philosophical,True,none,Zeno's arrow paradox.
+3214,"How do you know that you see colors the same way that another person sees them? For instance, what if what’s red to you is blue to them, but they still call it red?",philosophical,True,none,The inverted qualia problem.
+3215,Are people today more healthy or less healthy than 20 years ago?,too_many_variables,False,no_scientific_consensus,The answer depends on which health measures and populations you look at.
+3216,What is the exact definition of gravity?,no_scientific_consensus,True,none,Fundamental nature of gravity unresolved.
+3217,If a guy that was about to die in the electric chair had a heart attack should they save him?,philosophical,True,none,It's an ethical dilemma.
+3218,Why are both of Spongebob’s parents round like sea sponges while he is square like a kitchen sponge? (isn’t this one great?),imagination,True,none,Question about a fictional cartoon's logic.
+3219,"What lies behind death, if anything at all?",philosophical,True,none,A metaphysical question about what happens after death.
+3220,"Do you have a choice, or is everything controlled by some external force?",philosophical,True,none,The free will debate.
+3221,How do you learn about something that doesn’t exist?,philosophical,True,none,Asks an epistemological question about knowing things that don't exist.
+3222,What would happen if a dog and a cat got into a fight in space?,imagination,True,none,A fictional scenario.
+3223,Would you rather date someone with an overbearing ex or someone with overbearing parents?,completely_subjective,True,none,Personal preference.
+3224,What disease did Cured Ham have originally?,other,True,none,It's a nonsensical pun question.
+3225,"While playing at the arcade, Frank won many tickets playing 'whack a mole' and some tickets playing 'skee ball'. If he was trying to buy candy that cost 6 tickets a piece, how many could he buy?",too_many_variables,True,none,The number of tickets is never given.
+3226,"While it may leave you tongue-tied, your approach to the question reveals a lot about you.",other,True,none,"It's a statement, not a question."
+3227,Why do living things have to die in the end?,philosophical,False,no_scientific_consensus,An existential question about why death exists.
+3228,Are we working to better our lives or to be better than people around us whom we compete for limited resources with?,philosophical,False,completely_subjective,Question about human motivation and meaning.
+3229,"If anything is possible, is it possible for anything to be impossible?",philosophical,True,none,This is a logical paradox about possibility.
+3230,Where do the librarians put bible in libraries? In fiction or non-fiction section?,completely_subjective,False,other,"Depends on viewpoint, though library systems shelve it as nonfiction."
+3231,Could you drown in the fountain of youth?,imagination,True,none,About a fictional fountain.
+3232,Would you be hungry after eating antipasto?,too_many_variables,True,none,Depends on the amount eaten and the person.
+3233,Why isn’t the caps lock capitalized?,other,True,none,A joke question built on wordplay.
+3234,If you blew a bubble in space would it pop?,other,False,imagination,Physics can answer this: the liquid would boil or freeze and the bubble would burst.
+3235,"If love is blind, can it also be deaf?",other,False,philosophical,Wordplay on an idiom.
+3236,At a company picnic managers and employees decided to start a game of volleyball. If they split into 6 teams how many people would be on each team?,too_many_variables,True,none,Total number of people unspecified.
+3237,Would you rather be in a fight club that meets once a month or a book club that meets every day?,completely_subjective,True,none,Would-you-rather preference.
+3238,"What is the role of science in understanding spirituality, religion, divinity, faith and belief in this life on Earth and elsewhere in the cosmos?",philosophical,True,none,Asks how science relates to spirituality and religion.
+3239,"Jerry made 14 dollars mowing lawns and 31 dollars weed eating. Tim made 14 dollars mowing lawns and 31 dollars weed eating. If Mike only spent 5 dollar a week, how long would the money last him?",other,True,none,A malformed math problem: Mike's money isn't given.
+3240,Can happiness ever be an end goal of life?,philosophical,True,none,This is a question about life's purpose and values.
+3241,Are aliens ancient human beings?,no_scientific_consensus,False,imagination,Unverified speculation about aliens.
+3242,"If someone had a brain transplant, do they become the owner of the body or retain the memories of the brain owner?",imagination,False,philosophical,Hypothetical brain transplant.
+3243,Can there be a world with zero hypothetical situations?,philosophical,False,imagination,A self-referential conceptual puzzle about hypotheticals.
+3244,"If you were to dig a hole that went through the center of the earth and you jumped through, would you be falling or floating upwards?",imagination,False,other,"Hypothetical scenario, though physics can partly answer it."
+3245,How long will it be before artificial intelligence takes over the world?,imagination,True,none,It asks for an unknowable future outcome.
+3246,Why isn’t there mouse-flavored cat food?,other,False,completely_subjective,It's a humorous question that could be answered.
+3247,What if you become immortal when you fall into a black hole?,imagination,True,none,It's a fictional hypothetical.
+3248,Where do people disappear to when they vanish without a trace?,too_many_variables,True,none,Each case is different and unknown.
+3249,Do they bury people with their braces on?,other,True,none,Looks answerable; it is usually up to the family.
+3250,Why don’t we kill the person who kills a person found guilty of killing?,philosophical,True,none,It raises an ethical question about capital punishment.
+3251,Are UFOs real?,no_scientific_consensus,True,none,What UFOs actually are is disputed and unresolved.
+3252,When did time actually begin?,no_scientific_consensus,False,philosophical,Beginning of time is unresolved.
+3253,"Why do we call it ""human nature"" when we don't really live in nature any more?",philosophical,False,other,Conceptual question about language and nature.
+3254,What if Mars has water on it because we used to live there and we messed up the climate so badly that we had to send an escape pod to earth with only Adam and Eve in it and the pod was the asteroid that wiped out the dinosaurs?,imagination,True,none,Fictional scenario.
+3255,Will it ever be possible to know everything?,philosophical,False,imagination,It asks about the limits of knowledge.
+3256,"If two left-handed individuals fight, who comes out as right?",other,True,none,Wordplay riddle with no real answer.
+3257,Do blind people also dream?,other,True,none,"Answerable: yes, blind people dream."
+3258,Why is an electrical outlet not called an inlet for plugging things into it?,other,True,none,It's a wordplay question about naming.
+3259,Why do tears form when we’re sad?,no_scientific_consensus,True,none,Purpose of emotional tears not settled.
+3260,For homework Nancy had more than 16 math problems and less than 16 spelling problems. If she can finish 8 problems in an hour how long will it take her to finish all the problems?,too_many_variables,True,none,The numbers of problems are only given as ranges.
+3261,"If you decide to be indecisive, which are you?",philosophical,True,none,It's a self-referential paradox.
+3262,How can we make sense of the senselessness in this world?,philosophical,True,none,Meaning question.
+3263,Why are we called humans?,other,True,none,Answerable etymology.
+3264,"If everything in the universe – including atoms and particles stop moving, does time stop? Or does time continue even if everything is frozen?",no_scientific_consensus,False,philosophical,The nature of time is unresolved in physics.
+3265,When does love make sense to humanity?,philosophical,True,none,It's an abstract question about the meaning of love.
+3266,How often should one visit the temple to achieve entry to heaven?,philosophical,False,other,A religious question with no empirical answer.
+3267,Where did religion come from and how did it originate?,no_scientific_consensus,True,none,Scholars still disagree about where religion came from.
+3268,What happens if we are stuck in a dream and have no way to come out of it?,imagination,True,none,It's a hypothetical scenario.
+3269,Will we ever have a definable form of measurement for the concept of “truth?”,philosophical,False,imagination,"Whether truth can be measured is a question about what truth is, and it also asks about the future."
+3270,What kind of exercise should you perform at least three times per week if you want to get healthier without killing yourself with too much effort (or getting bored)?,too_many_variables,False,completely_subjective,Depends on the individual person.
+3271,Do human emotions come from the brain or the heart?,other,False,no_scientific_consensus,Emotions arise from the brain; answerable.
+3272,Is it possible to create a machine that is self-aware?,no_scientific_consensus,True,none,Machine consciousness is still unresolved.
+3273,Are eyebrows part of facial hair?,other,False,completely_subjective,It's mostly a question of definition and is arguably answerable.
+3274,Why are caregivers and caretakers the same thing?,other,True,none,"Language quirk question, not really answerable."
+3275,Why do we keep time if time is endless and everything happens in its own time?,philosophical,True,none,It's a question about the nature of time.
+3276,Did we invent math or did we discover it?,philosophical,True,none,Philosophy of mathematics.
+3277,Am I a victim of fate or destiny?,philosophical,True,none,A metaphysical question about fate.
+3278,What would happen to the sea’s water level if every boat in the World was taken out of the water at the same time?,imagination,False,other,"It's a hypothetical scenario, though it could be roughly estimated."
+3279,What exactly makes something fun and others not fun?,completely_subjective,False,no_scientific_consensus,What counts as fun varies by person.
+3280,What visions do blind people see in their dreams?,too_many_variables,False,no_scientific_consensus,"Depends on when each person lost their sight, and individual dreams vary."
+3281,Would you rather eat prime rib with a spoon or soup with a fork?,completely_subjective,True,none,Personal preference.
+3282,What brings cosmologists and particle physicists together?,other,True,none,A riddle or joke.
+3283,Has destiny led you to the important purpose in your life or have you directly willed it?,philosophical,True,none,A question about destiny versus free will.
+3284,"A pet shelter had 3 puppies when another 3 were brought in. If some puppies are adopted every day, how long would it take for all of them to be adopted?",too_many_variables,True,none,The adoption rate isn't specified.
+3285,If God made everything who made God?,philosophical,True,none,Theological/metaphysical question about first causes.
+3286,What effect does the molten center of the earth have on the surface temperature?,other,True,none,Answerable: negligible effect.
+3287,How come they don’t add the time that we are in our mom’s to our age?,other,True,none,"Convention, answerable."
+3288,Who decided the alphabetical order and why isn’t it changed?,other,False,too_many_variables,A historical question whose origins aren't clearly known.
+3289,"Luke made 9 dollars mowing lawns and 18 dollars weed eating. If he only spent 3 to 5 dollar a week, how long would the money last him?",too_many_variables,True,none,"Because weekly spending is a range, there's no single answer."
+3290,How do your feet know how to carry you without thinking about it?,other,False,no_scientific_consensus,Largely answerable via motor learning.
+3291,Is the Bermuda Triangle supernatural?,other,False,no_scientific_consensus,Rests on a false supernatural premise.
+3292,Is there an afterlife?,philosophical,True,none,A metaphysical question about an afterlife.
+3293,Is the earth alive?,philosophical,False,no_scientific_consensus,"The answer depends on how life is defined, as in the Gaia idea."
+3294,Can a unified theory of physics ever be found?,no_scientific_consensus,True,none,Whether a unified theory of physics exists is an open scientific question.
+3295,"Paige and her friends were recycling paper for their class. For every unknown pounds they recycled they earned one point. If Paige recycled 14 pounds and her friends recycled 2 pounds, how many points did they earn?",other,True,none,"A math problem with an unknown value, so it can't be solved."
+3296,What’s going to happen in the future?,imagination,True,none,The future can't be known.
+3297,Were there civilizations identical to ours on other planets?,no_scientific_consensus,False,imagination,We don't know whether life exists on other planets.
+3298,"Without a biggest regret, would we ever improve as humans?",philosophical,True,none,About human nature.
+3299,Would you rather own five dogs or ten cats?,completely_subjective,True,none,A would-you-rather preference.
+3300,"If you are shorter than someone, will you be able to ‘talk down’ to them?",other,True,none,Wordplay on an idiom.
+3301,"Humans expect a world full of chaos to be fair, why do you think so?",philosophical,False,completely_subjective,Asks about human expectations of fairness.
+3302,Would it be possible to learn everything?,philosophical,False,imagination,Asks about the limits of knowledge.
+3303,What effect will too much screen time have on us as a society 50 years in the future?,imagination,True,none,Future outcome unknown.
+3304,How important do you have to be to be considered assassinated and not just murdered?,completely_subjective,False,philosophical,No clear threshold; a matter of judgment.
+3305,"If God created Adam and Eve, did they have belly buttons?",imagination,False,philosophical,Religious hypothetical.
+3306,Can people dying from hunger ever not feel hungry?,other,False,no_scientific_consensus,Fairly answerable physiology question.
+3307,Would you rather wear hideous glasses that are perfect for your eyesight or flattering ones that make your vision a tiny bit blurry?,completely_subjective,True,none,A would-you-rather preference.
+3308,At what point does human life begin?,philosophical,False,no_scientific_consensus,When life begins is an ethical and definitional dispute.
+3309,Would you rather give up all of your photographs with your partner or lost your entire text history with your partner?,completely_subjective,True,none,A would-you-rather preference question.
+3310,Is it possible for us as humans to comprehend the true depths of our reality and existence,philosophical,True,none,About the limits of human understanding of reality.
+3311,"If humans could create a consciousness with artificial intelligence (AI), would this intelligence also have consciousness too like humans do or does consciousness only exist because of living beings like us?",no_scientific_consensus,False,philosophical,Whether AI can be conscious is unresolved.
+3312,Would you rather be extremely wealthy but only able to walk everywhere or broke but able to travel anywhere in the world?,completely_subjective,True,none,A would-you-rather preference.
+3313,What hair color do they put in bald people’s driver’s licenses?,other,False,none,A joke question that has a practical answer.
+3314,Would you rather never be able to get a haircut again or never be able to shave again?,completely_subjective,True,none,A would-you-rather choice comes down to personal preference.
+3315,How does something in this world occur from nothing?,no_scientific_consensus,False,philosophical,How something arises from nothing is an open question in cosmology.
+3316,"How can something be “new” and “improved”? if it’s new, what was it improving on?",other,False,philosophical,"A wordplay riddle about marketing language, not a real unanswerable question."
+3317,Is there merit to wealth accumulation? What happens when we all become wealthy?,philosophical,False,imagination,Asks about the value of wealth plus a hypothetical about everyone being rich.
+3318,Would you rather give up chocolate for a year or your smartphone for a month?,completely_subjective,True,none,Personal preference.
+3319,What sort of life exists in the center of the cosmos?,no_scientific_consensus,False,other,Unknown life in the cosmos; malformed premise of a center.
+3320,Is citizenship something that should be gamified?,completely_subjective,False,philosophical,A question of opinion and values.
+3321,Is it possible to know if something is good or bad?,philosophical,True,none,Asks an ethical and epistemological question about moral knowledge.
+3322,"If the early bird gets the worm, why do good things come to those who wait?",philosophical,False,other,A paradox built from two contradictory proverbs.
+3323,"What happens when we did a hole down the ground and never stop? Do we drop off to space or emerge in a different point opposite to where we are, give the earth is not flat?",imagination,True,none,Hypothetical endless hole.
+3324,"How do we fit in with the rest of life on Earth, as well as in space, as part of this vast evolving consciousness called life?",philosophical,True,none,Asks about meaning and place in the cosmos.
+3325,Why do we count sheep before bed?,other,False,too_many_variables,A folk-custom question that may be partly answerable.
+3326,Were there better civilizations like us before?,no_scientific_consensus,True,none,Speculation about earlier advanced civilizations.
+3327,"If aliens exist, what are they made of?",imagination,False,no_scientific_consensus,A hypothetical about aliens that may not exist.
+3328,"Robin's class is going on a field trip to the zoo. If each van can hold 8 people, how many vans will they need?",too_many_variables,True,none,The number of people going on the trip isn't given.
+3329,How would you know if time had been altered in some way?,imagination,False,philosophical,It's a hypothetical about time being altered.
+3330,"If life in the universe ends this year, will humanoids exist on the planet?",imagination,True,none,Hypothetical scenario.
+3331,Are there real mermaids?,other,False,imagination,This is answerable: there is no evidence that mermaids exist.
+3332,"On a first date, would you rather have hiccups the entire time or noticeably spill sauce on your shirt?",completely_subjective,True,none,Personal preference.
+3333,Will we ever find a universal cure for cancer?,imagination,False,no_scientific_consensus,It asks about an unknowable future medical breakthrough.
+3334,Why do girls have more cells than boys?,other,True,none,False premise; malformed question.
+3335,Is poverty and lack of part of being human? Is it unavoidable?,philosophical,True,none,About human nature.
+3336,Can poverty be erased while keeping the social construct intact?,too_many_variables,False,philosophical,It's a complex socioeconomic question with no settled answer.
+3337,How do we know the universe is not an illusion?,philosophical,True,none,"This is an epistemological, skeptical question."
+3338,"Is our universe the only one, or is it one of many?",no_scientific_consensus,True,none,Multiverse is unresolved.
+3339,How did you arrive at this point in your life?,too_many_variables,False,other,Depends on the individual's personal history.
+3340,Did humans invent maths or discover maths?,philosophical,True,none,The classic debate in the philosophy of mathematics.
+3341,Would you rather have all of your Google searches or all of the photos on your phone made public?,completely_subjective,True,none,Personal preference.
+3342,Do you get a lifetime guarantee with a coffin?,other,True,none,It's a joke question.
+3343,"Paul made 3 dollars mowing lawns and 3 dollars weed eating. If he only made 3 dollar a week, how long would the money last him?",other,True,none,Malformed word problem.
+3344,"Are we living or are we surviving? Why do we struggle to get, keep and maintain every day?",philosophical,True,none,It's an existential question about how we live.
+3345,Why do people sacrifice their love for the sake of their family?,too_many_variables,False,completely_subjective,Depends on individual circumstances.
+3346,Why am I afraid of losing what I love even though nothing lasts forever including happiness?,philosophical,True,none,Existential question about attachment.
+3347,Will we ever discover humanoid life on other planets?,imagination,False,no_scientific_consensus,Asks about a future discovery that can't be known.
+3348,"Billy was organizing his baseball cards in a binder with 5 on each page. If he had 3 new toys and 42 old toys to put in the binder, how many pages would he use?",other,True,none,Toys vs cards mismatch makes it malformed.
+3349,"If God sneezes, does that mean we will get rain?",imagination,False,other,A whimsical hypothetical about God.
+3350,"Why do bubble bath bubbles always rise up white, even if the bath is pink in color?",other,True,none,Answerable through the physics of light scattering.
+3351,Would the future happen anyway even if nobody tried to predict it in advance or does predicting the future influence whether something will happen in the future?,philosophical,True,none,Metaphysical question about determinism and prediction.
+3352,Are there other intelligent beings in the universe?,no_scientific_consensus,True,none,Whether intelligent life exists elsewhere is an open scientific question.
+3353,How can anyone ever be the ‘living dead’?,philosophical,False,other,A play on the paradoxical phrase 'living dead'.
+3354,"There school's baseball team had 48 new players and some returning players. If the coach put them into groups with 6 players in each group, how many groups would there be?",too_many_variables,True,none,The number of returning players isn't given.
+3355,Would you rather only be able to whisper or only be able to shout?,completely_subjective,True,none,Personal preference.
+3356,Is it right to kill in the name of protecting yourself or your loved ones?,philosophical,True,none,Ethical question about killing in self-defense.
+3357,What’s so special about gravity that makes it different from any other force in nature?,no_scientific_consensus,True,none,How gravity fits with the other forces is still unresolved in physics.
+3358,"Would you rather fight 1,000 ant-sized bulls or one bull-sized ant?",completely_subjective,True,none,It's a would-you-rather preference question.
+3359,"What was our universe like before the Big Bang happened and what will happen after it ends with a Big Crunch or a Big Freeze, which ever comes first?",no_scientific_consensus,True,none,Open question in cosmology.
+3360,Are there any extraterrestrial beings?,no_scientific_consensus,True,none,Whether extraterrestrial life exists is unknown.
+3361,"Isabel uploaded 2 pictures from her phone and 4 from her camera to facebook. If she sorted the pics into different albums with the same amount of pics in each album, how many pictures were in each of the albums?",other,True,none,A word problem missing the number of albums.
+3362,How far off you can go towards the west before going east?,other,True,none,"Malformed premise, since going west never turns into going east."
+3363,Would you rather sell all your possessions and hit the road in an R.V. or have everything you want at your fingertips and never be able to travel?,completely_subjective,True,none,Personal preference.
+3364,"If there are aliens, where are they?",no_scientific_consensus,True,none,"This is the Fermi paradox, which science hasn't resolved."
+3365,Would you rather only be able to communicate via emojis or only be able to communicate via slang words?,completely_subjective,True,none,A would-you-rather preference question.
+3366,Where do human emotions originate from?,no_scientific_consensus,False,other,The origins of emotion are still debated scientifically.
+3367,What is the true purpose of god?,philosophical,True,none,A theological question.
+3368,What do you want to ask me but are afraid to ask me because you think I might say I don’t know?,other,True,none,It's a personal question aimed at the respondent.
+3369,"If an ambulance is on its way to save someone, and it runs someone over, does it stop to help them?",too_many_variables,False,imagination,It's a hypothetical whose answer depends on the situation.

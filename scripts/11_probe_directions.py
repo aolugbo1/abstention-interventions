@@ -5,7 +5,7 @@ Per layer:
     to compare with the post's 0.974 at layer 15
   - a probe fit on the train split only: test balanced accuracy and recall on the
     held-out categories
-  - transfer to knowledge pairs and style-matched pairs: pairwise accuracy (how often the
+  - transfer to knowledge pairs: pairwise accuracy (how often the
     unanswerable member scores higher), for the probe and for the raw diff-of-means
     projection (no fitting at all). Compare with the text-only baselines.
   - the answerability direction: diff of means (unanswerable - answerable) on the train
@@ -74,7 +74,7 @@ def main() -> None:
                            s.get("category", pd.Series([None] * len(s))).to_numpy())
 
     transfer = {}  # name -> (uids, acts, answerable)
-    for name in ("knowledge_pairs", "style_matched"):
+    for name in ("knowledge_pairs",):
         p = acts_dir / f"{name}.pt"
         if p.exists():
             u, a = load_acts(p)
